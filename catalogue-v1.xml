@@ -809165,6 +809165,26 @@
         </server-credentials-in-use>
     </host>
     <host>
+        <ewp:admin-email>ewp-plus@it.auth.gr</ewp:admin-email>
+        <ewp:admin-email>ewp-monitor@it.auth.gr</ewp:admin-email>
+        <ewp:admin-provider>EWP Dashboard</ewp:admin-provider>
+        <ewp:admin-notes>Manifest File for general endpoints Erasmus Dashboard.</ewp:admin-notes>
+        <apis-implemented>
+            <d6:discovery version="6.0.0">
+                <d6:url>https://unizoneewp.it.auth.gr/rest/manifest/ieslacreueta.es</d6:url>
+            </d6:discovery>
+        </apis-implemented>
+        <institutions-covered>
+            <hei-id>ieslacreueta.es</hei-id>
+        </institutions-covered>
+        <client-credentials-in-use>
+            <rsa-public-key sha-256="5ec04cc565c184e688fea74c053b7da502e8076e8b201772c4898cf1ddf2fd3f"/>
+        </client-credentials-in-use>
+        <server-credentials-in-use>
+            <rsa-public-key sha-256="5ec04cc565c184e688fea74c053b7da502e8076e8b201772c4898cf1ddf2fd3f"/>
+        </server-credentials-in-use>
+    </host>
+    <host>
         <ewp:admin-email>emrex-admin@postit.csc.fi</ewp:admin-email>
         <ewp:admin-provider>CSC</ewp:admin-provider>
         <apis-implemented>
@@ -817874,6 +817894,11 @@ Standort Lörrach</name>
             <other-id type="erasmus">E  SEGOVIA08</other-id>
             <other-id type="pic">949620301</other-id>
             <name>LA ALBUERA</name>
+        </hei>
+        <hei id="ieslacreueta.es">
+            <other-id type="erasmus">E  ALICANT17</other-id>
+            <other-id type="pic">948660874</other-id>
+            <name>Instituto de Educación Secundaria la Creueta</name>
         </hei>
         <hei id="ieslagarrotxa.cat">
             <other-id type="erasmus">E  GIRONA09</other-id>
@@ -844354,6 +844379,18 @@ International Cooperation Office</name>
             bg5/wOFpmGxVBnh1SwRDwNP8VOIgCFyj3R5Ewj+nnY5K61WWzsV+t+X6Hzi+jxdQ4orUbu3reKdK
             3OLRxwVR4hiplbzkm72sfYv3gfWpNjjMvSwzah/mM0GMmAeiInBQTX75xY1AzrGisrfTB3L9jY2E
             1+5xMwIDAQAB
+        </rsa-public-key>
+        <rsa-public-key sha-256="5ec04cc565c184e688fea74c053b7da502e8076e8b201772c4898cf1ddf2fd3f">
+            MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA9W1dGhd46K5+g9cdpbHDshTk5knuzFdM
+            uNqWDEMJpWEQ09aLSrI55V4rzt1pDC/CTshTcFzun460t4dbDMdfOs1SYetOEJfaIpMepzY/Dm0Y
+            FWuh5oa47umePszeCNlg9BTr3XxtZUo2ebC/zRIK8vCNTi0BIh5vGmLUvTv3fAliMyHlOM3UEFlK
+            wn8OzFTogigDAUfNooVQJ3NyTbVy00WwlfgE7Vvs4qBy+BZH5yyzuJ+cbNqJwJtq/EkudNouRRJS
+            +2ZgrwfL0Zw4GSnsDl+ZPiXob2jwaxXJW5sTroTCkyE3hSWjGrZ4O5BSjpg8lnbRHuDZogqxfWhx
+            ehgfdeYjkfUjttKYqnodHKNqGYGAlkymokhWaftJ7Zti3ENdNTxe6DQGdvnT7whCWPi3lQ4OUlB6
+            Ov9AlcRnDVHNCZgOl9TqvjH+ZbsZ9tk7k2pAcuXn9PohrG4a8NzU9mtfh63zlpnwxc7jJqUOG1KR
+            +mHDjTrnlbsGkerlEqb62D6pIrzIpuFLdIMuLHOeQcrSHBc17Xvs1SJYE23REI7jo+UbNTkd368X
+            kRcAkd4iW9RyaX9gW9ejiHdoltexbYOcn7M7SS4pKdnb3XLC+BpY3mTR0rgcYt9XDCwZmMyv9Dqa
+            QQ3SD4Zdpiz6cphdxPBbpTxTspvCYWKitioRBUSxlD0CAwEAAQ==
         </rsa-public-key>
         <rsa-public-key sha-256="5ed707fbf438882583cbe81267f6fadb93306723f089955bd8b585311da6469c">
             MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAlFe9cedJ6MTakggzD+W6lLz4Jh/AO+xR
