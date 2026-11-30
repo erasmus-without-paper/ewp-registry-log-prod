@@ -809483,6 +809483,26 @@
         </server-credentials-in-use>
     </host>
     <host>
+        <ewp:admin-email>ewp-plus@it.auth.gr</ewp:admin-email>
+        <ewp:admin-email>ewp-monitor@it.auth.gr</ewp:admin-email>
+        <ewp:admin-provider>EWP Dashboard</ewp:admin-provider>
+        <ewp:admin-notes>Manifest File for general endpoints Erasmus Dashboard.</ewp:admin-notes>
+        <apis-implemented>
+            <d6:discovery version="6.0.0">
+                <d6:url>https://unizoneewp.it.auth.gr/rest/manifest/cuatrovientos.org</d6:url>
+            </d6:discovery>
+        </apis-implemented>
+        <institutions-covered>
+            <hei-id>cuatrovientos.org</hei-id>
+        </institutions-covered>
+        <client-credentials-in-use>
+            <rsa-public-key sha-256="fa74163bd56579f3e2a967e22b96d99eff7b6ccaca1d21bcb70dbf8f4adafb7f"/>
+        </client-credentials-in-use>
+        <server-credentials-in-use>
+            <rsa-public-key sha-256="fa74163bd56579f3e2a967e22b96d99eff7b6ccaca1d21bcb70dbf8f4adafb7f"/>
+        </server-credentials-in-use>
+    </host>
+    <host>
         <ewp:admin-email>emrex-admin@postit.csc.fi</ewp:admin-email>
         <ewp:admin-provider>CSC</ewp:admin-provider>
         <apis-implemented>
@@ -813343,6 +813363,11 @@ O2lmO4YPfXD/givJW3wEAXhWIRwp</certificate>
             <other-id type="erasmus">TR ADANA01</other-id>
             <other-id type="pic">999851072</other-id>
             <name>UNIVERSITY OF CUKUROVA</name>
+        </hei>
+        <hei id="cuatrovientos.org">
+            <other-id type="erasmus">E  PAMPLON11</other-id>
+            <other-id type="pic">949617779</other-id>
+            <name>Instituto Técnico Comercial Cuatrovientos Sociedad Cooperativa</name>
         </hei>
         <hei id="cucdb.fr">
             <other-id type="erasmus">F  DIJON47</other-id>
@@ -871808,6 +871833,18 @@ International Cooperation Office</name>
             skO2ZX7mummnvdMFAQfv+dWWskvhbRt8gGh1+vC27yld/lw7YyHUaJdL86LQ4XSaU3P3bi9DMq+D
             ttTj6LMCJflEeKiLvSj7zv3RIy+xdDYKiPAbNqLCjIZt4qQWMmaM5bafbMZYd9erXf1YUcKywOPm
             lxm3VwIDAQAB
+        </rsa-public-key>
+        <rsa-public-key sha-256="fa74163bd56579f3e2a967e22b96d99eff7b6ccaca1d21bcb70dbf8f4adafb7f">
+            MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAwrd6bMFuruQZF8xuzhBPCeKtA5GSLwyM
+            p85NFLJhZVfLO9Osyo5UWktjimD99aDIQxfTjodRjl2PKeQsdXyl8Y+Jjq2MsokK+ITMfSg2IloZ
+            MFItMed2AsBorWkrOH3LF/XPrwCygv4GjvYZUbodXcshacqFq4SN2C18AESSU+zrDkVoEE2EBVm7
+            c3E/nJ7aOVwBkA/9088v2XuzXX5OpSkIHTbxD9zD0N01GIKZKDVqV9Y9txlhY2hxlYrh3i68WZvZ
+            oHWaLf3Ue+roxvqxQnvyU/x4FKT5cgKe/Hf21zSx3KPz7EkaxwcnssNjT24Ig6zSOo0Uh78DwOwE
+            5xNJNIKFbww4BJgFa7Qej6LxIJ+iNDcHiIeb7EI9Zyzt2bNwm1KWzsPkunKkmXCx0gnfV9yskK06
+            fxwP6gw7P0h8DIaOkNYxmtt5jNNIRIpxzmEJao/ZiZLkG6yBY4MbWID9D2eCNOSgmZHM8s2Bgaye
+            GcYCvOSmnGPpHpyDuW8jrjsibsIJw/6oqTQXlWOfJlMyjQg+EHqUd0uuHyzm0x5kxGmFQNeq/aL0
+            Ivh9VwJyE852gEGHurkTCCVZ03+ghQqysQkjMC8niwkix2pULTh6PhOAnBgAgIpfCSth8b9nVcUx
+            DU6+o9RIMIElKcwNq+oUQAiQ8kx4qNLIyG4yHwpLSaMCAwEAAQ==
         </rsa-public-key>
         <rsa-public-key sha-256="fa7b5bc70f1cd38d384a3ec916097dd5bf1386f418e6a9ef81117428f7531e88">
             MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAq/QuTJV7GKX0eqUI8TUCdYKA7sRZWlGY
