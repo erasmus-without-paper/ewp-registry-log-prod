@@ -809443,6 +809443,26 @@
         </server-credentials-in-use>
     </host>
     <host>
+        <ewp:admin-email>ewp-plus@it.auth.gr</ewp:admin-email>
+        <ewp:admin-email>ewp-monitor@it.auth.gr</ewp:admin-email>
+        <ewp:admin-provider>EWP Dashboard</ewp:admin-provider>
+        <ewp:admin-notes>Manifest File for general endpoints Erasmus Dashboard.</ewp:admin-notes>
+        <apis-implemented>
+            <d6:discovery version="6.0.0">
+                <d6:url>https://unizoneewp.it.auth.gr/rest/manifest/pascal-lyc.spip.ac-rouen.fr</d6:url>
+            </d6:discovery>
+        </apis-implemented>
+        <institutions-covered>
+            <hei-id>pascal-lyc.spip.ac-rouen.fr</hei-id>
+        </institutions-covered>
+        <client-credentials-in-use>
+            <rsa-public-key sha-256="a1acffcf9b1c7d652af6dc6840bd0bef72c3b8ec6bcd989bda60235545cd36f7"/>
+        </client-credentials-in-use>
+        <server-credentials-in-use>
+            <rsa-public-key sha-256="a1acffcf9b1c7d652af6dc6840bd0bef72c3b8ec6bcd989bda60235545cd36f7"/>
+        </server-credentials-in-use>
+    </host>
+    <host>
         <ewp:admin-email>emrex-admin@postit.csc.fi</ewp:admin-email>
         <ewp:admin-provider>CSC</ewp:admin-provider>
         <apis-implemented>
@@ -822436,6 +822456,11 @@ Standort Lörrach</name>
             <other-id type="erasmus">B  BRUSSEL50</other-id>
             <other-id type="pic">949206305</other-id>
             <name>PERFORMING ARTS RESEARCH AND TRAINING STUDIOS ASBL PARTS</name>
+        </hei>
+        <hei id="pascal-lyc.spip.ac-rouen.fr">
+            <other-id type="erasmus">F  ROUEN46</other-id>
+            <other-id type="pic">881765406</other-id>
+            <name>Lycée Polyvalent Blaise Pascal</name>
         </hei>
         <hei id="pau.edu.tr">
             <other-id type="erasmus">TR DENIZLI01</other-id>
@@ -856390,6 +856415,18 @@ International Cooperation Office</name>
             m7nM3FjZgdJHxBoip4/bZRG0yfVYcEY1STSh0DNaBxBP/M1PQbtSqL9ma3iEBG7MiFYXBE49e+5U
             LObIjYN7adRnLqsjnfujrncMTYRlm6rNuFUKrM9My/GR427cr2v82mvdLeT3aehDt+dupt/Ob90W
             SdCj5hMA0QgtslyI1gi3Mpl9YyGtdR45aT9MHAE2uwMCAwEAAQ==
+        </rsa-public-key>
+        <rsa-public-key sha-256="a1acffcf9b1c7d652af6dc6840bd0bef72c3b8ec6bcd989bda60235545cd36f7">
+            MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAslX04Eag3xXDzaTUO62KDSz8roRzcJr4
+            PqMglI3vge6N0MM6rKsii4ljPDMXOC80MpACkZ7USPw4zJN1mALY9KYhQSBEW6j2ZEc4vfIje3fH
+            eJSGhSzxCuaP8e2QURKcGF0zg5eVltrq7oHW/Dk4RwNYNU+Ef9VhgxPr4MR9rcg5gjF+KHRCVUWs
+            gZYGdYJVMPCrmf+Te71obZGTNynO/zfS1oRGF+8HxvD4VfVWBg1sFuloLbOkHKnPPwczLvZFwN8s
+            Ednsmxlg0quo3+9TIFV0GVDOpHvUzt/OTReTTblRq+PqU2DXOAGuAopi62hDTLJh0JnQDwD6boAm
+            mtUX3naYtztuw2SY9rhl9PBcOz4htSgN9iVHKkZ5DouwaQDBEkVdv29gztpyM3EmEkkbxx17z6Zr
+            lacKQZe2SxH7BoMVBSpcRD+Tcz3ycY33rwDmmITVWi0Cs+NC11oHK0A0m0Pku9rKDWFpZ+sRKyKO
+            dY+jxyYrDZIlRP0wYFU7OeZUvjJKZCielfmM+kx0irFWDbRkHtzNUZIRdgUCs6WPXJth8j8mf0L+
+            QJqPS+Mo6uz+Sv25XCi0MU+77wOPsv8bi1aE19C0vqwh+FoW929abts+m8Iz8KrpPL4H2BcyIGee
+            Z8LWNAolV95+U9jrGY+UKAvHoqReWLSIMRPCcPJ0wzECAwEAAQ==
         </rsa-public-key>
         <rsa-public-key sha-256="a1af8d73c0c6b86b7f7a337abf7b0b38666dcddb9ec1717646bb30e29af6103b">
             MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzw4KPstnejdWk0ctrwKgONYS7pC+QR0P
