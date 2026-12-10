@@ -810287,6 +810287,26 @@
         </server-credentials-in-use>
     </host>
     <host>
+        <ewp:admin-email>ewp-plus@it.auth.gr</ewp:admin-email>
+        <ewp:admin-email>ewp-monitor@it.auth.gr</ewp:admin-email>
+        <ewp:admin-provider>EWP Dashboard</ewp:admin-provider>
+        <ewp:admin-notes>Manifest File for general endpoints Erasmus Dashboard.</ewp:admin-notes>
+        <apis-implemented>
+            <d6:discovery version="6.0.0">
+                <d6:url>https://unizoneewp.it.auth.gr/rest/manifest/akc.ac.cy</d6:url>
+            </d6:discovery>
+        </apis-implemented>
+        <institutions-covered>
+            <hei-id>akc.ac.cy</hei-id>
+        </institutions-covered>
+        <client-credentials-in-use>
+            <rsa-public-key sha-256="ff08fcee8000478e45d8fa7faeace3e072c3f615ca7ad898e8540d4ceaf0724d"/>
+        </client-credentials-in-use>
+        <server-credentials-in-use>
+            <rsa-public-key sha-256="ff08fcee8000478e45d8fa7faeace3e072c3f615ca7ad898e8540d4ceaf0724d"/>
+        </server-credentials-in-use>
+    </host>
+    <host>
         <ewp:admin-email>emrex-admin@postit.csc.fi</ewp:admin-email>
         <ewp:admin-provider>CSC</ewp:admin-provider>
         <apis-implemented>
@@ -811707,6 +811727,11 @@ O2lmO4YPfXD/givJW3wEAXhWIRwp</certificate>
             <other-id type="pic">989289809</other-id>
             <name xml:lang="de">Akademie der bildenden Künste Wien</name>
             <name xml:lang="en">Akademie der bildenden Künste Wien</name>
+        </hei>
+        <hei id="akc.ac.cy">
+            <other-id type="erasmus">CY DERYNEIA01</other-id>
+            <other-id type="pic">928673830</other-id>
+            <name>C.CH.Educational Holdings Ltd</name>
         </hei>
         <hei id="akdeniz.edu.tr">
             <other-id type="eche">220189-EPP-1-2014-1-TR-EPPKA3-ECHE</other-id>
@@ -873526,6 +873551,18 @@ International Cooperation Office</name>
             /y3PBP04ZIOcBXcBUz0Tk3IsfxUiH0wFriziL3FYraQalVPseHIBZBo0537aMT0u+vYL9PNd0l6/
             hS9izj2/4YUzmk9Z0mpbp2bQ0peM/bTqdKxohjpyFmxv3+tuvJaPRNoFulkCB2c6WxQ1wgQSAmyN
             8rJBIwIDAQAB
+        </rsa-public-key>
+        <rsa-public-key sha-256="ff08fcee8000478e45d8fa7faeace3e072c3f615ca7ad898e8540d4ceaf0724d">
+            MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAs6z4+iuGPLhKToILQps7nZjaMqMJSNFL
+            XcUqpUacf0109Gq0+Cc7GAgCD5/DBak4akiukAKkAYsWtDpsevt8mP3hpuuD73kDh4jGoKYSLTPK
+            tQu3QxFYWM8HB4SLuz6Bzrz3PQ0Lbx7j6X+htZ4xQn4Af4XG82lRDu2fa8jTPAyaCT+geFgu0fmH
+            p5lW0gbsdwrLGDKjP4lcOoXofis3JZccW3JBEscDSQT+NBARYAIutZn6kMSP6APduj2GcyIvdxTy
+            tvnkVGdJ/gw4aQ781TDhVeNarfD13zk9ZDauOiQ8z4sSg8rF808ldQ/E/3a6iBxxLH1O/mFhWzVN
+            uYUKRJoILTbfmnnJZVCl1nkja97wHk7bMUBU83ce/viuKhmI+m93AefIslOJhHd7Tw2iG1uNgpBW
+            IxRfY9fVxENOOtaoZZn+SsWrTKmOdS0RDA3iHRrRjIcz+3dGhCX/gj1SP0GJm9Qj0Fe1LzbGP7mN
+            S50HAhLAjwPzX2C5CrOZhRHxZTccvJ+TKArQWgemdAmiMdZ3SMQc/vYVb2iFLx7cKoXh/o0S7amK
+            BqM3182VIq/Wc1TuFLBkEc5kSBT0mLIycyXwjm8S2NIcVpuH4uiYgz9yymPkgZ7QzNW9OH5a0Lcw
+            AanLnDZJs+pYYCLzyRkQSySnf4iHLl2j77mZ0xe7mq8CAwEAAQ==
         </rsa-public-key>
         <rsa-public-key sha-256="ff25024e9d7c3fe18592592d6ac331531a378e92f6e2edfef5aa3098cadef382">
             MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA1RdnXMgOXENJ65as+4GT856LbDAxtX1F
