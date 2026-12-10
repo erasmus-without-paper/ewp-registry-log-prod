@@ -810347,6 +810347,26 @@
         </server-credentials-in-use>
     </host>
     <host>
+        <ewp:admin-email>ewp-plus@it.auth.gr</ewp:admin-email>
+        <ewp:admin-email>ewp-monitor@it.auth.gr</ewp:admin-email>
+        <ewp:admin-provider>EWP Dashboard</ewp:admin-provider>
+        <ewp:admin-notes>Manifest File for general endpoints Erasmus Dashboard.</ewp:admin-notes>
+        <apis-implemented>
+            <d6:discovery version="6.0.0">
+                <d6:url>https://unizoneewp.it.auth.gr/rest/manifest/jean-de-prades.entmip.fr</d6:url>
+            </d6:discovery>
+        </apis-implemented>
+        <institutions-covered>
+            <hei-id>jean-de-prades.entmip.fr</hei-id>
+        </institutions-covered>
+        <client-credentials-in-use>
+            <rsa-public-key sha-256="a0da655c1ce3a049c6f57026d39987b544afa17bd828af259d428884d65c4b24"/>
+        </client-credentials-in-use>
+        <server-credentials-in-use>
+            <rsa-public-key sha-256="a0da655c1ce3a049c6f57026d39987b544afa17bd828af259d428884d65c4b24"/>
+        </server-credentials-in-use>
+    </host>
+    <host>
         <ewp:admin-email>emrex-admin@postit.csc.fi</ewp:admin-email>
         <ewp:admin-provider>CSC</ewp:admin-provider>
         <apis-implemented>
@@ -820733,6 +820753,11 @@ Standort Lörrach</name>
             <other-id type="pic">999876292</other-id>
             <name xml:lang="cs">JIHOČESKÁ UNIVERZITA V ČESKÝCH BUDĚJOVICÍCH</name>
             <name xml:lang="en">UNIVERSITY OF SOUTH BOHEMIA IN ČESKÉ BUDĚJOVICE</name>
+        </hei>
+        <hei id="jean-de-prades.entmip.fr">
+            <other-id type="erasmus">F  MONTAUB12</other-id>
+            <other-id type="pic">946087076</other-id>
+            <name>LPO Jean De Prades</name>
         </hei>
         <hei id="jean-monnet-montpellier.mon-ent-occitanie.fr">
             <other-id type="erasmus">F  MONTPEL36</other-id>
@@ -857245,6 +857270,18 @@ International Cooperation Office</name>
             SwJiSovvsQDyd5Yxfy0n8osFDx8LvtG91nBxNIJuykzL+fcuJ/vc4LVdk5EysqYINccZV3OO/v5W
             bPw/bF7RpXkJYi63BpMa2vxZfP11ius+13VQK66paAqa3oQTBvVBcW4acLnuKrI9ZDbY2fl6yDfc
             f1ki4kbyodc+ez5MYZToszyce7QctKRVPQWD4jhbbGcCAwEAAQ==
+        </rsa-public-key>
+        <rsa-public-key sha-256="a0da655c1ce3a049c6f57026d39987b544afa17bd828af259d428884d65c4b24">
+            MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAtDE+iebmx4/KfgFiISFoJtucNMS0s2Mi
+            mr2DehAoqVJvsWdbtnjRrpWN23ZtNwCBH/WHUI9jhPtFnz50unAVc1m55yALDL523GKhPQed+eYc
+            Bvb2e4r04OT6MBrqC+yH7voFycS/QxzEp6ypBYlevQMHtrqOUC6+ldo78svppLkMYpUwL0UUXoh9
+            8ebL11SGcGCiT1IiHRdFuoeQNT3erRh++S24AqzLw+xQ8N361n2xopfAeRjwXcgWMplibnp3nNyt
+            +dogD2tnNnGTskQGfxJdpyuetwerYusn8pH+qE/GIqMoOiIZOCXPpax09xzagKsCpHxuMpkDvAjm
+            EtJfjpxuW2k9Ncna0qs92OzZMHk4Np+IOkvltzTv2jzSwOMRqJWjwTf+xp/6x1fnv6QtAcuXMuIX
+            5dpEwZxqPWqxmP+8IbwNgIhya5t2RlNB1ThpPcP/7CnXlfgbqwk/mlHi9aFG4t1/EckfLFQJaxv1
+            GC6ciQKW2FD28HkOx+X0JvVpSszGluB0uUpK1UkjQmaWT3ZkWcUZFWX6dU+lwQcy4ntoQdz4/HI/
+            lIZI8eDNDILCiQlWpiSJdyWXnu+4CvsCw3T++WmVT9u4KqCb2s47NNpMllQtEChgT11iJlUdQstl
+            JShc4m1UDuiniRtVToqXRxPJjdb4jygR6KwB9fxWL/sCAwEAAQ==
         </rsa-public-key>
         <rsa-public-key sha-256="a0eb929d00c817cd2a90b36a9685f9cee61b75bf4fbcb1d7d79d3720ab55212c">
             MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAhA/A2jfiNv4+cnTw1sbud8rLtnlKNFMz
