@@ -810367,6 +810367,26 @@
         </server-credentials-in-use>
     </host>
     <host>
+        <ewp:admin-email>ewp-plus@it.auth.gr</ewp:admin-email>
+        <ewp:admin-email>ewp-monitor@it.auth.gr</ewp:admin-email>
+        <ewp:admin-provider>EWP Dashboard</ewp:admin-provider>
+        <ewp:admin-notes>Manifest File for general endpoints Erasmus Dashboard.</ewp:admin-notes>
+        <apis-implemented>
+            <d6:discovery version="6.0.0">
+                <d6:url>https://unizoneewp.it.auth.gr/rest/manifest/gs4e.com</d6:url>
+            </d6:discovery>
+        </apis-implemented>
+        <institutions-covered>
+            <hei-id>gs4e.com</hei-id>
+        </institutions-covered>
+        <client-credentials-in-use>
+            <rsa-public-key sha-256="fe56e0417bca89529d4a50a054a72d370dc6455e2e06d293bc1cf83cb1239b72"/>
+        </client-credentials-in-use>
+        <server-credentials-in-use>
+            <rsa-public-key sha-256="fe56e0417bca89529d4a50a054a72d370dc6455e2e06d293bc1cf83cb1239b72"/>
+        </server-credentials-in-use>
+    </host>
+    <host>
         <ewp:admin-email>emrex-admin@postit.csc.fi</ewp:admin-email>
         <ewp:admin-provider>CSC</ewp:admin-provider>
         <apis-implemented>
@@ -817362,6 +817382,11 @@ Standort Lörrach</name>
             <other-id type="erasmus">F  DOLE04</other-id>
             <other-id type="pic">949507878</other-id>
             <name>OGEC du LYCEE PASTEUR MONT ROLAND</name>
+        </hei>
+        <hei id="gs4e.com">
+            <other-id type="erasmus">NL AMSTERD74</other-id>
+            <other-id type="pic">885466150</other-id>
+            <name>UNKNOWN UNIVERSITY OF APPLIED SCIENCES B.V.</name>
         </hei>
         <hei id="gsa.ac.uk">
             <other-id type="erasmus">UK GLASGOW03</other-id>
@@ -873502,6 +873527,18 @@ International Cooperation Office</name>
             cONGdZlXH3IGcXOjsC76W3G0+2Qoir8fHpw//GpAV6saRIqD4YpP/27J8sxwMkgSp1VTj6Kfjbem
             33a0EI2T5si+7dNi+Gj57SG+TPNM3eAKg20ersW6LocTB0zE2quRt4a980IxoeUT871L3UEYAllv
             gex0+QIDAQAB
+        </rsa-public-key>
+        <rsa-public-key sha-256="fe56e0417bca89529d4a50a054a72d370dc6455e2e06d293bc1cf83cb1239b72">
+            MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA3WTwm0ObedKh3gpXC/02Ps5/9gBKKcga
+            LtKN15zub/SQzfY/bwgJUtNWW5TCdlj0nXlnneWoGjoULU5zA8USnRFFk6zHT3tIS7u2SypBki0Q
+            ocbvt4ggGIl0z/Zuj5wgVOPPOgO7k7DqKmYW9tTf3yHDPUEaSBRQsgmJTl1ku1mJ+JyOz5+FE+i5
+            0IH5nKNzbP2opzZlax7k0+HCx9lUfXF+dl8cISIsIchaqIyz2OhCI/kX3nuN3oM9JtPr3LnqnDlV
+            ompd+NmNUXwC+QUAxaXMdXuzr+EL9FbszpxEuKe01F6R79xnpf++jlNd++5jvgq8m7mBtLd5eS57
+            FDt0JC4ZSaXI09Uf1l/Eai2h9fb3NlG8ahOSLNbO0057F7720PVMK0lltkJxe4/WQ0oDAFcwQQTd
+            /oQ5ux73Ou9xgTkeZxRDKoe13MbuSkh9rpuZwrN747ee2mUneLqB9Or3lKbOsIIsjm99SmZQgKaa
+            zFwpvmcOHGgDf4yYr22xm2hB21MRXDELceC6gMcg+ZR8j4q5iAYi4RAhj+Bhp4wPbnhmEh4J9WmR
+            eJu25GyZ8mbDp8EAm++/nKBN18NnjE7XHiX7pEawir6arIwNxDoARVucLGm8qlp4UaYVAL6RX9dh
+            Sl72bO7Ui/B1GrpX8DHFfFWBy8BjCA5PW3UP3eSjU+sCAwEAAQ==
         </rsa-public-key>
         <rsa-public-key sha-256="fe68af0cd1e8c63146adad60107fe61e352cfa0e40efbcb380922c990b6fe4ce">
             MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA8Bcj3L4EX/4Ws41TN7z5XbbzRFVbVQ3B
