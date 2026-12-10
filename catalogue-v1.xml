@@ -810267,6 +810267,26 @@
         </server-credentials-in-use>
     </host>
     <host>
+        <ewp:admin-email>ewp-plus@it.auth.gr</ewp:admin-email>
+        <ewp:admin-email>ewp-monitor@it.auth.gr</ewp:admin-email>
+        <ewp:admin-provider>EWP Dashboard</ewp:admin-provider>
+        <ewp:admin-notes>Manifest File for general endpoints Erasmus Dashboard.</ewp:admin-notes>
+        <apis-implemented>
+            <d6:discovery version="6.0.0">
+                <d6:url>https://unizoneewp.it.auth.gr/rest/manifest/eplea-obernai-erstein.epl67.fr</d6:url>
+            </d6:discovery>
+        </apis-implemented>
+        <institutions-covered>
+            <hei-id>eplea-obernai-erstein.epl67.fr</hei-id>
+        </institutions-covered>
+        <client-credentials-in-use>
+            <rsa-public-key sha-256="d8a7ee73910bd0d3ad95f87ce701e0da613b076df1ac52c6ebb56f28c9f6b1dc"/>
+        </client-credentials-in-use>
+        <server-credentials-in-use>
+            <rsa-public-key sha-256="d8a7ee73910bd0d3ad95f87ce701e0da613b076df1ac52c6ebb56f28c9f6b1dc"/>
+        </server-credentials-in-use>
+    </host>
+    <host>
         <ewp:admin-email>emrex-admin@postit.csc.fi</ewp:admin-email>
         <ewp:admin-provider>CSC</ewp:admin-provider>
         <apis-implemented>
@@ -815462,6 +815482,11 @@ Standort Lörrach</name>
             <other-id type="erasmus">F  ST-LIVR03</other-id>
             <other-id type="pic">948068689</other-id>
             <name>EPLEFPA LOT ET GARONNE</name>
+        </hei>
+        <hei id="eplea-obernai-erstein.epl67.fr">
+            <other-id type="erasmus">F  STRASBO55</other-id>
+            <other-id type="pic">943486409</other-id>
+            <name>l&amp;#39;EPLEFPA du Bas-Rhin</name>
         </hei>
         <hei id="eplo.int">
             <other-id type="erasmus">I  ROMA48</other-id>
@@ -867065,6 +867090,18 @@ International Cooperation Office</name>
             ya+cuMG3p5FC+HSE3vjCndK8E4V9TgJxAXG9ZV0/Tf6otpa2TGmzcFU/XPmk8zvGob+2Q/WaGiSS
             W+2wX2kDbRD7NQSKRgXO0klkHNN43leNOcfcsqpZqPMvmQEgSw92cz1pSsxU/tK0qTExszPN9eMQ
             k1Kg3wIDAQAB
+        </rsa-public-key>
+        <rsa-public-key sha-256="d8a7ee73910bd0d3ad95f87ce701e0da613b076df1ac52c6ebb56f28c9f6b1dc">
+            MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAsUoq2X6VvNMe8AEjhinZvBGHdhT9St9T
+            SbUDxk20tHGn4y1Dk0YnkQo1t3T9I7d4aslhMutERwxXIvVoUltU1r1Uq10K48mslg9Nvzfv4zyh
+            sHhLyYNbPZuj4PRidEvCDF/WZ/t6XMEWsBDZw532cEB1Gkfys/EEY1hJs47cB0RVvHDj0bmel/UC
+            JtvVLNxY9mmeQ2vEEoDutvQ6MKxR52Taqeze0A8IDSZFYkxRS9UQ2f66SxXuPnUWNQZNDKX5Jk0C
+            pLAmlGm5VFmXdy+wVUMBwNizs0FC5374TN0v6gQfh5Uzs1zLBWpfEOB4pQwuWESEUE29ap8k2PLH
+            5ImbtX8v6ftrQe2XNyHZzhYQv7+ZBGHaP0VOFB0IWGUJR3XP9AEr9KkPk5ALIOuT73w0OQF4WyvI
+            U3qbrfjDYShmWoUa0Z0LEF/a1Le46aqL4D9qd9IIcJ3oS4BVfXgDSsw715tlskuJjvkqQ2JCJTra
+            5aCd0WPaevo3p7/EQcO6uEBZLvCahLUZsFunORNVSZah/XQo2gMSB2t3PfmKMgwMBKCAaDSuw2wz
+            d6I4mfM330FAPcbmdNfa4JL8+NijBecTIxI7Dm23c15HAj4rhVEH2jkrnaArvSIPyp1aTsJAG7wB
+            0YDCSKsEVQUqhGAKJgTYwUV3b0c72llYObULx2X60jMCAwEAAQ==
         </rsa-public-key>
         <rsa-public-key sha-256="d8ab5653e85acbe3701c607254ce1f298ebe4804b8e9c07bfea9da1a49e269c3">
             MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAxuxxIwkAPgDXVhobGKZWe+nOmth7xYMe
