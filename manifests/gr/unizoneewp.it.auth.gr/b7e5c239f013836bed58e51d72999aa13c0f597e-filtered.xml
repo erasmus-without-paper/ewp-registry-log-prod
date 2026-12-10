@@ -1,0 +1,39 @@
+<manifest
+    xmlns="https://github.com/erasmus-without-paper/ewp-specs-api-discovery/tree/stable-v6"
+    xmlns:ewp="https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd"
+    xmlns:r="https://github.com/erasmus-without-paper/ewp-specs-api-registry/tree/stable-v1"
+    xmlns:sec="https://github.com/erasmus-without-paper/ewp-specs-sec-intro/tree/stable-v2"
+    xmlns:sec-cli-anon="https://github.com/erasmus-without-paper/ewp-specs-sec-cliauth-none/tree/stable-v1"
+    xmlns:sec-cli-http="https://github.com/erasmus-without-paper/ewp-specs-sec-cliauth-httpsig/tree/stable-v1"
+    xmlns:sec-cli-tls="https://github.com/erasmus-without-paper/ewp-specs-sec-cliauth-tlscert/tree/stable-v1"
+    xmlns:sec-svr-http="https://github.com/erasmus-without-paper/ewp-specs-sec-srvauth-httpsig/tree/stable-v1"
+    xmlns:sec-svr-tls="https://github.com/erasmus-without-paper/ewp-specs-sec-srvauth-tlscert/tree/stable-v1"
+>
+    <host>
+        <ewp:admin-email>ewp-plus@it.auth.gr</ewp:admin-email>
+        <ewp:admin-email>ewp-monitor@it.auth.gr</ewp:admin-email>
+        <ewp:admin-provider>EWP Dashboard</ewp:admin-provider>
+        <ewp:admin-notes>Manifest File for general endpoints Erasmus Dashboard.</ewp:admin-notes>
+        <r:apis-implemented>
+            <discovery
+                xmlns="https://github.com/erasmus-without-paper/ewp-specs-api-discovery/blob/stable-v6/manifest-entry.xsd"
+                version="6.0.0"
+            >
+                <url>https://unizoneewp.it.auth.gr/rest/manifest/universitateaeuropeanadragan.ro</url>
+            </discovery>
+        </r:apis-implemented>
+        <institutions-covered>
+            <r:hei id="universitateaeuropeanadragan.ro">
+                <r:other-id type="erasmus">RO LUGOJ01</r:other-id>
+                <r:other-id type="pic">866927704</r:other-id>
+                <r:name>Universitatea Europeana Dragan din Lugoj</r:name>
+            </r:hei>
+        </institutions-covered>
+        <client-credentials-in-use>
+            <rsa-public-key>MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAlzeFWI4oBeP8GEqocJPYxP8ARvZaajoI26aSIQpFwCYR4HhM5JDe/zPCWOU2QKsFlQZ8nMURuYkLb67cpf+/8HBv2lKGKzdyAgYWuCtnf1Jhsm+0ZNBfCX32zSnLoZTksjNYqWgI21o5BDojq740I+VJm3CgDJni36Pjcv08hfrr0JxaRTRPu/rTrBhlhJ+J0zBSn3hnWIOAX/q4g5kmx76UcSPUCvq2n6xzjqnuO2sNY+Z8HR9bb6MW/DUjogLR7F/Ll5kNFNBytHvJag0kRJpiYiB1FGru0rBFDAFSUkLgk8iWHkhrRa3qMjH6Zh1ZvNJKzOgVYTaQpUP1uufMgA9kvP9EnwTgDMBR+qMQObwArjkzGvMlgdCry08thVdtNZQiriIopajYUrCnUf3vpJhLjNLeOlTJFiHI/3hlzaaxamPtV8ZBw/wCXXCooMk5i8L2YR0l1oUYWivA2JdxqS03HgX10f98fQfzjbtbgcfgXt2fsOiF84P+2KCsl4Bz3MLHF2SfsRQB4qW8lPAtUNv1PY5zDDMyzdm4droyrNcz3Fhseu4/ZkLBEhLFVhh4G+jfTzlx/dMEbs7iMm8cNk9g6lzjTmB14NfUOdCcnIRNR+AmbeKv2dW/9zhYb+4vM2OT2qAPTvDVVNQzqpbDcBH6VXKyrPKXVlpUhaAyKJ0CAwEAAQ==</rsa-public-key>
+        </client-credentials-in-use>
+        <server-credentials-in-use>
+            <rsa-public-key>MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAlzeFWI4oBeP8GEqocJPYxP8ARvZaajoI26aSIQpFwCYR4HhM5JDe/zPCWOU2QKsFlQZ8nMURuYkLb67cpf+/8HBv2lKGKzdyAgYWuCtnf1Jhsm+0ZNBfCX32zSnLoZTksjNYqWgI21o5BDojq740I+VJm3CgDJni36Pjcv08hfrr0JxaRTRPu/rTrBhlhJ+J0zBSn3hnWIOAX/q4g5kmx76UcSPUCvq2n6xzjqnuO2sNY+Z8HR9bb6MW/DUjogLR7F/Ll5kNFNBytHvJag0kRJpiYiB1FGru0rBFDAFSUkLgk8iWHkhrRa3qMjH6Zh1ZvNJKzOgVYTaQpUP1uufMgA9kvP9EnwTgDMBR+qMQObwArjkzGvMlgdCry08thVdtNZQiriIopajYUrCnUf3vpJhLjNLeOlTJFiHI/3hlzaaxamPtV8ZBw/wCXXCooMk5i8L2YR0l1oUYWivA2JdxqS03HgX10f98fQfzjbtbgcfgXt2fsOiF84P+2KCsl4Bz3MLHF2SfsRQB4qW8lPAtUNv1PY5zDDMyzdm4droyrNcz3Fhseu4/ZkLBEhLFVhh4G+jfTzlx/dMEbs7iMm8cNk9g6lzjTmB14NfUOdCcnIRNR+AmbeKv2dW/9zhYb+4vM2OT2qAPTvDVVNQzqpbDcBH6VXKyrPKXVlpUhaAyKJ0CAwEAAQ==</rsa-public-key>
+        </server-credentials-in-use>
+    </host>
+</manifest>
