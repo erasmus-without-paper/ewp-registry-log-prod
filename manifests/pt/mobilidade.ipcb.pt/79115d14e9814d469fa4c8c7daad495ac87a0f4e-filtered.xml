@@ -49,8 +49,8 @@
     xmlns:ns52="https://github.com/erasmus-without-paper/ewp-specs-sec-cliauth-httpsig/tree/stable-v1"
     xmlns:ns53="https://github.com/erasmus-without-paper/ewp-specs-sec-srvauth-httpsig/tree/stable-v1"
     xmlns:ns54="https://github.com/erasmus-without-paper/ewp-specs-sec-reqencr-tls/tree/stable-v1"
-    xmlns:ns55="https://github.com/erasmus-without-paper/ewp-specs-sec-resencr-tls/tree/stable-v1"
-    xmlns:ns56="https://github.com/erasmus-without-paper/ewp-specs-api-factsheet/tree/stable-v1"
+    xmlns:ns55="https://github.com/erasmus-without-paper/ewp-specs-api-factsheet/tree/stable-v1"
+    xmlns:ns56="https://github.com/erasmus-without-paper/ewp-specs-sec-resencr-tls/tree/stable-v1"
     xmlns:ns57="https://github.com/erasmus-without-paper/ewp-specs-api-echo/tree/stable-v2"
     xmlns:ns58="https://github.com/erasmus-without-paper/ewp-specs-api-omobility-las/blob/stable-v1/endpoints/update-request.xsd"
     xmlns:ns59="https://github.com/erasmus-without-paper/ewp-specs-api-omobilities/blob/stable-v3/endpoints/update-request.xsd"
@@ -61,8 +61,8 @@
     xmlns:ns63="https://github.com/erasmus-without-paper/ewp-specs-api-omobility-la-cnr/tree/stable-v1"
     xmlns:ns64="https://github.com/erasmus-without-paper/ewp-specs-api-imobility-cnr/tree/stable-v2"
     xmlns:ns7="https://github.com/erasmus-without-paper/ewp-specs-types-address/tree/stable-v1"
-    xmlns:ns8="https://github.com/erasmus-without-paper/ewp-specs-types-academic-term/tree/stable-v2"
-    xmlns:ns9="https://github.com/erasmus-without-paper/ewp-specs-api-omobility-las/blob/stable-v1/endpoints/get-response.xsd"
+    xmlns:ns8="https://github.com/erasmus-without-paper/ewp-specs-api-omobility-las/blob/stable-v1/endpoints/get-response.xsd"
+    xmlns:ns9="https://github.com/erasmus-without-paper/ewp-specs-types-academic-term/tree/stable-v2"
 >
     <ns3:host>
         <admin-email>ewp@digitalis.pt</admin-email>
@@ -85,7 +85,7 @@
                         <ns54:tls/>
                     </ns28:request-encryption-methods>
                     <ns28:response-encryption-methods>
-                        <ns55:tls/>
+                        <ns56:tls/>
                     </ns28:response-encryption-methods>
                 </ns29:http-security>
                 <ns29:url>https://mobilidade.ipcb.pt/mobilidadenet/ewp/ewpstage/echo</ns29:url>
@@ -105,7 +105,7 @@
                         <ns54:tls/>
                     </ns28:request-encryption-methods>
                     <ns28:response-encryption-methods>
-                        <ns55:tls/>
+                        <ns56:tls/>
                     </ns28:response-encryption-methods>
                 </ns32:http-security>
                 <ns32:url>https://mobilidade.ipcb.pt/mobilidadenet/ewp/ewpstage/institutions</ns32:url>
@@ -125,7 +125,7 @@
                         <ns54:tls/>
                     </ns28:request-encryption-methods>
                     <ns28:response-encryption-methods>
-                        <ns55:tls/>
+                        <ns56:tls/>
                     </ns28:response-encryption-methods>
                 </ns34:http-security>
                 <ns34:url>https://mobilidade.ipcb.pt/mobilidadenet/ewp/ewpstage/ounits</ns34:url>
@@ -146,7 +146,7 @@
                         <ns54:tls/>
                     </ns28:request-encryption-methods>
                     <ns28:response-encryption-methods>
-                        <ns55:tls/>
+                        <ns56:tls/>
                     </ns28:response-encryption-methods>
                 </ns41:http-security>
                 <ns41:url>https://mobilidade.ipcb.pt/mobilidadenet/ewp/ewpstage/courses</ns41:url>
@@ -167,7 +167,7 @@
                         <ns54:tls/>
                     </ns28:request-encryption-methods>
                     <ns28:response-encryption-methods>
-                        <ns55:tls/>
+                        <ns56:tls/>
                     </ns28:response-encryption-methods>
                 </ns47:http-security>
                 <ns47:url>https://mobilidade.ipcb.pt/mobilidadenet/ewp/ewpstage/courserep</ns47:url>
@@ -188,7 +188,7 @@
                         <ns54:tls/>
                     </ns28:request-encryption-methods>
                     <ns28:response-encryption-methods>
-                        <ns55:tls/>
+                        <ns56:tls/>
                     </ns28:response-encryption-methods>
                 </ns38:http-security>
                 <ns38:get-url>https://mobilidade.ipcb.pt/mobilidadenet/ewp/ewpstage/iias_get</ns38:get-url>
@@ -210,7 +210,7 @@
                         <ns54:tls/>
                     </ns28:request-encryption-methods>
                     <ns28:response-encryption-methods>
-                        <ns55:tls/>
+                        <ns56:tls/>
                     </ns28:response-encryption-methods>
                 </ns40:http-security>
                 <ns40:url>https://mobilidade.ipcb.pt/mobilidadenet/ewp/ewpstage/iias_cnr</ns40:url>
@@ -229,7 +229,7 @@
                         <ns54:tls/>
                     </ns28:request-encryption-methods>
                     <ns28:response-encryption-methods>
-                        <ns55:tls/>
+                        <ns56:tls/>
                     </ns28:response-encryption-methods>
                 </ns36:http-security>
                 <ns36:url>https://mobilidade.ipcb.pt/mobilidadenet/ewp/ewpstage/iias_approval</ns36:url>
@@ -249,7 +249,7 @@
                         <ns54:tls/>
                     </ns28:request-encryption-methods>
                     <ns28:response-encryption-methods>
-                        <ns55:tls/>
+                        <ns56:tls/>
                     </ns28:response-encryption-methods>
                 </ns46:http-security>
                 <ns46:url>https://mobilidade.ipcb.pt/mobilidadenet/ewp/ewpstage/iias_approval_cnr</ns46:url>
@@ -268,7 +268,7 @@
                         <ns54:tls/>
                     </ns28:request-encryption-methods>
                     <ns28:response-encryption-methods>
-                        <ns55:tls/>
+                        <ns56:tls/>
                     </ns28:response-encryption-methods>
                 </ns39:http-security>
                 <ns39:url>https://mobilidade.ipcb.pt/mobilidadenet/ewp/ewpstage/factsheet</ns39:url>
@@ -287,7 +287,7 @@
                         <ns54:tls/>
                     </ns28:request-encryption-methods>
                     <ns28:response-encryption-methods>
-                        <ns55:tls/>
+                        <ns56:tls/>
                     </ns28:response-encryption-methods>
                 </ns43:http-security>
                 <ns43:get-url>https://mobilidade.ipcb.pt/mobilidadenet/ewp/ewpstage/omobility_la_get</ns43:get-url>
@@ -310,7 +310,7 @@
                         <ns54:tls/>
                     </ns28:request-encryption-methods>
                     <ns28:response-encryption-methods>
-                        <ns55:tls/>
+                        <ns56:tls/>
                     </ns28:response-encryption-methods>
                 </ns35:http-security>
                 <ns35:url>https://mobilidade.ipcb.pt/mobilidadenet/ewp/ewpstage/omobility_la_cnr</ns35:url>
@@ -330,7 +330,7 @@
                         <ns54:tls/>
                     </ns28:request-encryption-methods>
                     <ns28:response-encryption-methods>
-                        <ns55:tls/>
+                        <ns56:tls/>
                     </ns28:response-encryption-methods>
                 </ns45:http-security>
                 <ns45:url>https://mobilidade.ipcb.pt/mobilidadenet/ewp/ewpstage/file</ns45:url>
