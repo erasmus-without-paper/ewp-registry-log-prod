@@ -811793,6 +811793,26 @@
         </server-credentials-in-use>
     </host>
     <host>
+        <ewp:admin-email>ewp-plus@it.auth.gr</ewp:admin-email>
+        <ewp:admin-email>ewp-monitor@it.auth.gr</ewp:admin-email>
+        <ewp:admin-provider>EWP Dashboard</ewp:admin-provider>
+        <ewp:admin-notes>Manifest File for general endpoints Erasmus Dashboard.</ewp:admin-notes>
+        <apis-implemented>
+            <d6:discovery version="6.0.0">
+                <d6:url>https://unizoneewp.it.auth.gr/rest/manifest/juandecolonia.es</d6:url>
+            </d6:discovery>
+        </apis-implemented>
+        <institutions-covered>
+            <hei-id>juandecolonia.es</hei-id>
+        </institutions-covered>
+        <client-credentials-in-use>
+            <rsa-public-key sha-256="7266e48d2e0f821df4a08fd0b8bdbc94bb60ae31b1fdbe32ac80160c31efcce6"/>
+        </client-credentials-in-use>
+        <server-credentials-in-use>
+            <rsa-public-key sha-256="7266e48d2e0f821df4a08fd0b8bdbc94bb60ae31b1fdbe32ac80160c31efcce6"/>
+        </server-credentials-in-use>
+    </host>
+    <host>
         <ewp:admin-email>emrex-admin@postit.csc.fi</ewp:admin-email>
         <ewp:admin-provider>CSC</ewp:admin-provider>
         <apis-implemented>
@@ -822223,6 +822243,11 @@ Standort Lörrach</name>
             <other-id type="pic">916350174</other-id>
             <name xml:lang="en">Gendarmerie and Coast Guard Academy</name>
             <name xml:lang="tr">Jandarma Sahil ve Güvenlik Akademisi</name>
+        </hei>
+        <hei id="juandecolonia.es">
+            <other-id type="erasmus">E  BURGOS02</other-id>
+            <other-id type="pic">949430084</other-id>
+            <name>Centro Integrado de Formación Profesional Juan de Colonia</name>
         </hei>
         <hei id="jules-fil.mon-ent-occitanie.fr">
             <other-id type="erasmus">F  CARCASS09</other-id>
@@ -850593,6 +850618,18 @@ International Cooperation Office</name>
             1zy6nugWmGzURsJ9iRzSM6LWcfVw41IUmpkQpSx4EHNLyeq8VPgsNXbkxi/HEQiqKctfgbR/AQpy
             0TvaIBCjp0F/YdPyWOeyEx2P6FB/QFAW3G1eR7hWguWawUnG0Y02ktNimxIkFQiS2Kub+m1nq5CC
             mOrtNm114I7enju1DHUe84qtFG5lzQXA+owwWUbFGV8CAwEAAQ==
+        </rsa-public-key>
+        <rsa-public-key sha-256="7266e48d2e0f821df4a08fd0b8bdbc94bb60ae31b1fdbe32ac80160c31efcce6">
+            MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAwpFbDajVnB/5oQpxgpl3OJcV1HgR6kVi
+            CnZzfQotNbaQSVAp07D36GDBn3rZprtLIW9IObcghXc6pOICl13Wvv0xINo/W/PSky07Nj9BmXMT
+            N0wNPGRAQHWaCAbePXQ0zw2o5Z+AjwWm1k5Grws7uqSGbOsuM5gtbbNyJBM/zKqvAmoOCRUDVsY+
+            /Z0Zs3TXPNIi9Z/C79rCnKr9f+2J3E7XHJpgzJ7X5+61j9eoiooXc4QtES7tz57ADnap9VV03i+A
+            UjysKI5mIURxQiOFp73INvGq5E405Z5tpVkfZbpZgAvNV1BI2DDPQJvBX0sAfxwiPs67wxZgdUIZ
+            TVXsE/K4+NlIrEI/Zfz8dnh1Oxo3zds81q0zFcIyPhyMFzRltstxkDkq3JwyEtHeVzkIBE2gHWZT
+            Dr4lRGk/hGMnYrSkRHD/IhoRe+OEZ/isuX9lWoyGegI0bInCMS53vro3B0pKBQX7RAaXK+j69SjL
+            kl2Zt9MkwP7k4Qewo0WNe/rXUHYQlwPkdN6fXPrqFZuobQag66FOpYz2ZKwHcmA88JGpee0nTuzA
+            gJ7sl9E1QWgrUmi4vbfbl27iq7kucYyN7wDZyX58R0J+mdM9DJkwV5D5pENsnfRNcIe3C74opmKq
+            n2uaKN1oasHcS0YbrTO5Wr4jSrBzDrb8gmn4vjdR8l8CAwEAAQ==
         </rsa-public-key>
         <rsa-public-key sha-256="729079b3acdf138007b32415a982c1c765a18911fcbf51a4d505945f75383331">
             MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAxbkRNygWrcgsHHy9bfLsDTrz3aLBHa5D
