@@ -1,1 +1,1183 @@
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?><ns3:manifest xmlns="https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd" xmlns:ns2="https://github.com/erasmus-without-paper/ewp-specs-api-registry/tree/stable-v1" xmlns:ns3="https://github.com/erasmus-without-paper/ewp-specs-api-discovery/tree/stable-v6" xmlns:ns4="https://github.com/erasmus-without-paper/ewp-specs-api-registry/blob/stable-v1/manifest-entry.xsd" xmlns:ns5="https://github.com/erasmus-without-paper/ewp-specs-sec-intro/tree/stable-v2" xmlns:ns6="https://github.com/erasmus-without-paper/ewp-specs-api-factsheet/blob/stable-v1/manifest-entry.xsd" xmlns:ns7="https://github.com/erasmus-without-paper/ewp-specs-api-mt-mobilities/blob/stable-v1/manifest-entry.xsd" xmlns:ns8="https://github.com/erasmus-without-paper/ewp-specs-api-mt-projects/blob/stable-v1/manifest-entry.xsd" xmlns:ns9="https://github.com/erasmus-without-paper/ewp-specs-api-mt-dictionaries/blob/stable-v1/manifest-entry.xsd" xmlns:ns10="https://github.com/erasmus-without-paper/ewp-specs-api-mt-institutions/blob/stable-v1/manifest-entry.xsd" xmlns:ns11="https://github.com/erasmus-without-paper/ewp-specs-api-imobility-tor-stats/blob/stable-v1/manifest-entry.xsd" xmlns:ns12="https://github.com/erasmus-without-paper/ewp-specs-api-imobility-tor-cnr/blob/stable-v2/manifest-entry.xsd" xmlns:ns13="https://github.com/erasmus-without-paper/ewp-specs-api-imobility-tors/blob/stable-v3/manifest-entry.xsd" xmlns:ns14="https://github.com/erasmus-without-paper/ewp-specs-api-imobility-cnr/blob/stable-v2/manifest-entry.xsd" xmlns:ns15="https://github.com/erasmus-without-paper/ewp-specs-api-imobilities/blob/stable-v2/manifest-entry.xsd" xmlns:ns16="https://github.com/erasmus-without-paper/ewp-specs-api-omobility-la-cnr/blob/stable-v1/manifest-entry.xsd" xmlns:ns17="https://github.com/erasmus-without-paper/ewp-specs-api-omobility-las/blob/stable-v1/manifest-entry.xsd" xmlns:ns18="https://github.com/erasmus-without-paper/ewp-specs-api-omobility-cnr/blob/stable-v2/manifest-entry.xsd" xmlns:ns19="https://github.com/erasmus-without-paper/ewp-specs-api-omobility-stats/blob/stable-v1/manifest-entry.xsd" xmlns:ns20="https://github.com/erasmus-without-paper/ewp-specs-api-omobilities/blob/stable-v3/manifest-entry.xsd" xmlns:ns21="https://github.com/erasmus-without-paper/ewp-specs-api-course-replication/blob/stable-v1/manifest-entry.xsd" xmlns:ns22="https://github.com/erasmus-without-paper/ewp-specs-api-courses/blob/stable-v1/manifest-entry.xsd" xmlns:ns23="https://github.com/erasmus-without-paper/ewp-specs-api-iia-approval-cnr/blob/stable-v2/manifest-entry.xsd" xmlns:ns24="https://github.com/erasmus-without-paper/ewp-specs-api-iia-approval-cnr/blob/stable-v1/manifest-entry.xsd" xmlns:ns25="https://github.com/erasmus-without-paper/ewp-specs-api-iias-approval/blob/stable-v2/manifest-entry.xsd" xmlns:ns26="https://github.com/erasmus-without-paper/ewp-specs-api-iias-approval/blob/stable-v1/manifest-entry.xsd" xmlns:ns27="https://github.com/erasmus-without-paper/ewp-specs-api-iia-cnr/blob/stable-v3/manifest-entry.xsd" xmlns:ns28="https://github.com/erasmus-without-paper/ewp-specs-api-iia-cnr/blob/stable-v2/manifest-entry.xsd" xmlns:ns29="https://github.com/erasmus-without-paper/ewp-specs-api-iias/blob/stable-v7/manifest-entry.xsd" xmlns:ns30="https://github.com/erasmus-without-paper/ewp-specs-api-iias/blob/stable-v6/manifest-entry.xsd" xmlns:ns31="https://github.com/erasmus-without-paper/ewp-specs-api-file/blob/stable-v1/manifest-entry.xsd" xmlns:ns32="https://github.com/erasmus-without-paper/ewp-specs-api-ounits/blob/stable-v2/manifest-entry.xsd" xmlns:ns33="https://github.com/erasmus-without-paper/ewp-specs-api-institutions/blob/stable-v2/manifest-entry.xsd" xmlns:ns34="https://github.com/erasmus-without-paper/ewp-specs-api-echo/blob/stable-v2/manifest-entry.xsd" xmlns:ns35="https://github.com/erasmus-without-paper/ewp-specs-api-discovery/blob/stable-v6/manifest-entry.xsd" xmlns:ns36="https://github.com/erasmus-without-paper/ewp-specs-sec-cliauth-none/tree/stable-v1" xmlns:ns37="https://github.com/erasmus-without-paper/ewp-specs-sec-cliauth-httpsig/tree/stable-v1" xmlns:ns38="https://github.com/erasmus-without-paper/ewp-specs-sec-srvauth-httpsig/tree/stable-v1"><ns3:host><admin-email>ewp@sop.co.at</admin-email><admin-provider>Mobility-Online</admin-provider><admin-notes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="MultilineStringWithOptionalLang" xml:lang="en">stable v2.23978 (09/12/2026)</admin-notes><ns2:apis-implemented><ns35:discovery version="6.0.0"><ns35:url>https://mobility.uni-konstanz.de/mobility/ewp/manifest?api=all</ns35:url></ns35:discovery><ns33:institutions version="2.2.0"><ns33:http-security><ns5:client-auth-methods><ns37:httpsig/></ns5:client-auth-methods><ns5:server-auth-methods><ns38:httpsig/></ns5:server-auth-methods></ns33:http-security><ns33:url>https://mobility.uni-konstanz.de/mobility/ewp/institutions/uni-konstanz.de</ns33:url><ns33:max-hei-ids>3</ns33:max-hei-ids></ns33:institutions><ns32:organizational-units version="2.1.1"><ns32:http-security><ns5:client-auth-methods><ns37:httpsig/></ns5:client-auth-methods><ns5:server-auth-methods><ns38:httpsig/></ns5:server-auth-methods></ns32:http-security><ns32:url>https://mobility.uni-konstanz.de/mobility/ewp/ounits/uni-konstanz.de</ns32:url><ns32:max-ounit-ids>3</ns32:max-ounit-ids><ns32:max-ounit-codes>3</ns32:max-ounit-codes></ns32:organizational-units><ns29:iias version="7.0.0"><ns29:http-security><ns5:client-auth-methods><ns37:httpsig/></ns5:client-auth-methods><ns5:server-auth-methods><ns38:httpsig/></ns5:server-auth-methods></ns29:http-security><ns29:get-url>https://mobility.uni-konstanz.de/mobility/ewp/iias/get/uni-konstanz.de</ns29:get-url><ns29:max-iia-ids>1</ns29:max-iia-ids><ns29:index-url>https://mobility.uni-konstanz.de/mobility/ewp/iias/index/uni-konstanz.de</ns29:index-url><ns29:stats-url>https://mobility.uni-konstanz.de/mobility/ewp/iias/stats/uni-konstanz.de</ns29:stats-url></ns29:iias><ns27:iia-cnr version="3.0.0"><ns27:http-security><ns5:client-auth-methods><ns37:httpsig/></ns5:client-auth-methods><ns5:server-auth-methods><ns38:httpsig/></ns5:server-auth-methods></ns27:http-security><ns27:url>https://mobility.uni-konstanz.de/mobility/ewp/iias/cnr/uni-konstanz.de</ns27:url></ns27:iia-cnr><ns25:iias-approval version="2.0.0"><ns25:http-security><ns5:client-auth-methods><ns37:httpsig/></ns5:client-auth-methods><ns5:server-auth-methods><ns38:httpsig/></ns5:server-auth-methods></ns25:http-security><ns25:url>https://mobility.uni-konstanz.de/mobility/ewp/iias-approval/get/uni-konstanz.de</ns25:url><ns25:max-iia-ids>1</ns25:max-iia-ids></ns25:iias-approval><ns23:iia-approval-cnr version="2.0.0"><ns23:http-security><ns5:client-auth-methods><ns37:httpsig/></ns5:client-auth-methods><ns5:server-auth-methods><ns38:httpsig/></ns5:server-auth-methods></ns23:http-security><ns23:url>https://mobility.uni-konstanz.de/mobility/ewp/iias-approval-cnr/cnr/uni-konstanz.de</ns23:url></ns23:iia-approval-cnr><ns17:omobility-las version="1.2.0"><ns17:http-security><ns5:client-auth-methods><ns37:httpsig/></ns5:client-auth-methods><ns5:server-auth-methods><ns38:httpsig/></ns5:server-auth-methods></ns17:http-security><ns17:get-url>https://mobility.uni-konstanz.de/mobility/ewp/mobility_out_la/get/uni-konstanz.de</ns17:get-url><ns17:index-url>https://mobility.uni-konstanz.de/mobility/ewp/mobility_out_la/index/uni-konstanz.de</ns17:index-url><ns17:update-url>https://mobility.uni-konstanz.de/mobility/ewp/mobility_out_la/update/uni-konstanz.de</ns17:update-url><ns17:stats-url>https://mobility.uni-konstanz.de/mobility/ewp/mobility_out_la/get/stats/uni-konstanz.de</ns17:stats-url><ns17:max-omobility-ids>1</ns17:max-omobility-ids></ns17:omobility-las><ns16:omobility-la-cnr version="1.1.0"><ns16:http-security><ns5:client-auth-methods><ns37:httpsig/></ns5:client-auth-methods><ns5:server-auth-methods><ns38:httpsig/></ns5:server-auth-methods></ns16:http-security><ns16:url>https://mobility.uni-konstanz.de/mobility/ewp/mobility_out_la/cnr/uni-konstanz.de</ns16:url><ns16:stats-url>https://mobility.uni-konstanz.de/mobility/ewp/mobility_out_la/cnr/stats/uni-konstanz.de</ns16:stats-url><ns16:max-omobility-ids>1</ns16:max-omobility-ids></ns16:omobility-la-cnr><ns6:factsheet version="1.2.0"><ns6:http-security><ns5:client-auth-methods><ns37:httpsig/></ns5:client-auth-methods><ns5:server-auth-methods><ns38:httpsig/></ns5:server-auth-methods></ns6:http-security><ns6:url>https://mobility.uni-konstanz.de/mobility/ewp/factsheets/uni-konstanz.de</ns6:url><ns6:max-hei-ids>3</ns6:max-hei-ids></ns6:factsheet></ns2:apis-implemented><ns3:institutions-covered><ns2:hei id="uni-konstanz.de"><ns2:other-id type="pic">999866204</ns2:other-id><ns2:other-id type="erasmus">D  KONSTAN01</ns2:other-id><ns2:other-id type="euc">29950</ns2:other-id><ns2:name xml:lang="de">UNIVERSITÄT KONSTANZ</ns2:name><ns2:name xml:lang="en">UNIVERSITÄT KONSTANZ</ns2:name></ns2:hei></ns3:institutions-covered><ns3:client-credentials-in-use><ns3:rsa-public-key>MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAhCGHXk14BkwvVWP7CmHQazk2MT0zoqM8QlOwCdyQ+qe9sxIsa8YcfjVsFxUK1JpPnnHd+EtoIk/sd66J5ZYA4/Bb/ijDEA3+KWe8hJLxh5UINe5Cxn2jS2ciyH6kJzDpfdZfRwFF9ukmdwkS9F1af9OtGlvWeN7IbjsWL92K2qj6BbxFOuitfZ9g2XG0bY9LmoYyEcOxPJLfUaXuj46TYR6LZ8QuHjRgRJY+/JuCHyZinCAA8QPvzDle+HuoXJSKJ7WhIjJpHYwNw+cRTjfl8sKP+sMHhhN0ZFDZKG0lI6GODQOJULPp7zJCvmXEZByDHZ4VY4biq2qpn9AgVDkUkQIDAQAB</ns3:rsa-public-key></ns3:client-credentials-in-use><ns3:server-credentials-in-use><ns3:rsa-public-key>MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAhCGHXk14BkwvVWP7CmHQazk2MT0zoqM8QlOwCdyQ+qe9sxIsa8YcfjVsFxUK1JpPnnHd+EtoIk/sd66J5ZYA4/Bb/ijDEA3+KWe8hJLxh5UINe5Cxn2jS2ciyH6kJzDpfdZfRwFF9ukmdwkS9F1af9OtGlvWeN7IbjsWL92K2qj6BbxFOuitfZ9g2XG0bY9LmoYyEcOxPJLfUaXuj46TYR6LZ8QuHjRgRJY+/JuCHyZinCAA8QPvzDle+HuoXJSKJ7WhIjJpHYwNw+cRTjfl8sKP+sMHhhN0ZFDZKG0lI6GODQOJULPp7zJCvmXEZByDHZ4VY4biq2qpn9AgVDkUkQIDAQAB</ns3:rsa-public-key></ns3:server-credentials-in-use></ns3:host></ns3:manifest>
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+    <meta charset="utf-8">
+
+<!-- 
+	********************************************************************************
+	*                                                                *****  **     *
+	*              TYPO3 by in2code.de - Wir leben TYPO3           ******  ****    *
+	*                                                               *****  **      *
+	* www.in2code.de / info(at)in2code(dot)de / +49 8031 8873983     *****         *
+	*                                                                  **          *
+	********************************************************************************
+
+	This website is powered by TYPO3 - inspiring people to share!
+	TYPO3 is a free open source Content Management Framework initially created by Kasper Skaarhoj and licensed under GNU/GPL.
+	TYPO3 is copyright 1998-2026 of Kasper Skaarhoj. Extensions are copyright of their respective owners.
+	Information and contribution at https://typo3.org/
+-->
+
+
+<title>IT-Schutzmaßnahmen über die Feiertage | Metaseiten | Universität Konstanz</title>
+<meta http-equiv="x-ua-compatible" content="IE=edge">
+<meta name="generator" content="TYPO3 CMS">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<meta name="robots" content="index,follow">
+<meta name="language" content="de">
+<meta name="date" content="2026-12-18">
+
+
+<link rel="stylesheet" href="/_assets/d0060765264d0f0dd8f864e53bf3abd5/Stylesheets/member.css?1797578099" media="all">
+<link rel="stylesheet" href="/_assets/6a3d11332f75103df2a9828a4dc38e3f/Css/main.css?1797578099" media="all">
+<link rel="stylesheet" href="/_assets/28e6c0efaf8745cca828908b1bcfbf8d/Css/style.css?1797578099" media="all">
+<link rel="stylesheet" href="/_assets/78fb6cf22fa7d58988e5d712a1e601ba/Css/tables.css?1797578099" media="all">
+<link rel="stylesheet" href="/_assets/4494abc9f78ce463c181602903984673/Css/style.css?1784724585" media="all">
+<link rel="stylesheet" href="/_assets/a92153751098915699a1afa17e77f864/Css/styles.css?1797582838" media="all">
+
+
+
+<script src="/_assets/a92153751098915699a1afa17e77f864/JavaScripts/Static/jquery-3.7.1.min.js?1797582804"></script>
+<script src="/_assets/a92153751098915699a1afa17e77f864/JavaScripts/Static/jquery-migrate-3.5.2.min.js?1797582804"></script>
+<script src="/_assets/a92153751098915699a1afa17e77f864/JavaScripts/Static/jquery-ui.min.js?1797582804"></script>
+
+
+<link rel="shortcut icon" type="image/png" href="/_assets/a92153751098915699a1afa17e77f864/Images/Favicons/default.png" />
+<link rel="canonical" href="https://www.uni-konstanz.de/it-schutzmassnahmen-ueber-die-feiertage/">
+
+<link rel="alternate" hreflang="de-DE" href="https://www.uni-konstanz.de/it-schutzmassnahmen-ueber-die-feiertage/">
+<link rel="alternate" hreflang="en-US" href="https://www.uni-konstanz.de/en/it-security-measures-over-the-festive-period/">
+<link rel="alternate" hreflang="x-default" href="https://www.uni-konstanz.de/it-schutzmassnahmen-ueber-die-feiertage/">
+</head>
+<body data-page-identifier="172172" class="layout-in2template__Detail ">
+
+
+
+
+
+<nav class="anchormenu" aria-label="Sprungmenü">
+	<ul>
+		<li><a href="#navigation" tabindex="1">Hauptnavigation</a></li>
+		<li><a href="#sidebar-menu" tabindex="1">Seiten-Navigation</a></li>
+		<li><a href="#content" tabindex="1">Seiteninhalt</a></li>
+		<li><a href="#footer-menu" tabindex="1">Hilfe &amp; Kontakt</a></li>
+	</ul>
+</nav>
+
+
+
+
+
+
+
+<header>
+	<nav class="nav-bar" id="nav-bar" role="navigation" aria-label="Hauptnavigation" data-mobilebutton-text="Menü">
+		<a class="search" href="#" data-layer="search" title="Suchoverlay Öffnen/Schließen">
+			<span class="icon-search"></span>
+		</a>
+		<a class="logo-small" href="https://www.uni-konstanz.de/">
+			<img alt="Universität Konstanz" src="/_assets/a92153751098915699a1afa17e77f864/Images/logo-small.svg" width="91" height="35" />
+		</a>
+		<div>
+			
+				
+
+<ul class="nav-main" id="nav-main">
+	
+		
+			<li class="">
+				
+						<a href="/universitaet/" class="more " data-title="Universität Konstanz">Universität</a>
+
+						<div class="dropdown">
+							<div>
+								<div class="flex-container">
+									<ul>
+										<li class="primary">
+											<a href="/universitaet/">
+												Universität
+												<span class="icon-arrow-right"></span>
+											</a>
+										</li>
+										
+											<li id="">
+												<a href="/universitaet/ueber-die-universitaet-konstanz/" class="">Über die Universität Konstanz</a>
+											</li>
+										
+											<li id="">
+												<a href="/universitaet/aktuelles-und-medien/" class="">Aktuelles und Medien</a>
+											</li>
+										
+											<li id="">
+												<a href="/universitaet/leitung-organisation-und-verwaltung/" class="">Leitung, Organisation und Verwaltung</a>
+											</li>
+										
+											<li id="">
+												<a href="/universitaet/sektionen-und-fachbereiche/" class="">Sektionen und Fachbereiche</a>
+											</li>
+										
+											<li id="">
+												<a href="/international-office/" class="">International</a>
+											</li>
+										
+											<li id="">
+												<a href="/universitaet/transfer/" class="">Transfer</a>
+											</li>
+										
+											<li id="">
+												<a href="/universitaet/nachhaltige-entwicklung/" class="">Nachhaltige Entwicklung</a>
+											</li>
+										
+									</ul>
+									
+										<div class="image-container grayscale" style="background-image: url('/fileadmin/_processed_/7/4/csm_Bierdeckel_e645cdad19.jpg');"></div>
+									
+								</div>
+							</div>
+						</div>
+
+					
+
+			</li>
+		
+	
+		
+			<li class="">
+				
+						<a href="/studieren/" class="more " data-title="Studieren an der Universität Konstanz">Studieren</a>
+
+						<div class="dropdown">
+							<div>
+								<div class="flex-container">
+									<ul>
+										<li class="primary">
+											<a href="/studieren/">
+												Studieren
+												<span class="icon-arrow-right"></span>
+											</a>
+										</li>
+										
+											<li id="">
+												<a href="/studieren/deine-universitaet-deine-zukunft/" class="">Vor dem Studium</a>
+											</li>
+										
+											<li id="">
+												<a href="/studieren/vor-dem-studium/bewerbung-und-immatrikulation/" class="">Bewerbung und Immatrikulation</a>
+											</li>
+										
+											<li id="">
+												<a href="/studieren/im-studium/" class="">Im Studium</a>
+											</li>
+										
+											<li id="">
+												<a href="/studieren/rund-ums-studium/" class="">Rund ums Studium</a>
+											</li>
+										
+											<li id="">
+												<a href="/studieren/nach-dem-studium/" class="">Nach dem Studium</a>
+											</li>
+										
+											<li id="">
+												<a href="/studieren/international/" class="">International studieren</a>
+											</li>
+										
+											<li id="">
+												<a href="/studieren/universitaet-fuer-alle/" class="">Universität für alle</a>
+											</li>
+										
+											<li id="">
+												<a href="/studieren/beratung-und-service/" class="">Beratung und Service</a>
+											</li>
+										
+									</ul>
+									
+										<div class="image-container grayscale" style="background-image: url('/fileadmin/_processed_/e/9/csm_studieren_landingpage_zugeschnitten_11fde42b18.jpg');"></div>
+									
+								</div>
+							</div>
+						</div>
+
+					
+
+			</li>
+		
+	
+		
+			<li class="">
+				
+						<a href="/forschen/" class="more " data-title="Forschen an der Universität Konstanz">Forschen</a>
+
+						<div class="dropdown">
+							<div>
+								<div class="flex-container">
+									<ul>
+										<li class="primary">
+											<a href="/forschen/">
+												Forschen
+												<span class="icon-arrow-right"></span>
+											</a>
+										</li>
+										
+											<li id="">
+												<a href="/forschen/forschungsprofil/" class="">Forschungsprofil</a>
+											</li>
+										
+											<li id="">
+												<a href="/forschen/exzellenzstrategie/" class="">Exzellenzstrategie</a>
+											</li>
+										
+											<li id="">
+												<a href="https://www.exc.uni-konstanz.de/ungleichheit/" class="">Exzellenzcluster</a>
+											</li>
+										
+											<li id="">
+												<a href="/forschen/akademische-karriereentwicklung/" class="">Akademische Karriereentwicklung</a>
+											</li>
+										
+											<li id="">
+												<a href="/forschen/forschungseinrichtungen/" class="">Forschungseinrichtungen</a>
+											</li>
+										
+											<li id="">
+												<a href="/forschen/forschungsfoerderung-und-wissenschaftsunterstuetzende-angebote/" class="">Forschungsförderung und wissenschaftsunterstützende Angebote</a>
+											</li>
+										
+											<li id="">
+												<a href="/universitaet/transfer/" class="">Transfer</a>
+											</li>
+										
+											<li id="">
+												<a href="/forschen/international/" class="">International</a>
+											</li>
+										
+									</ul>
+									
+										<div class="image-container grayscale" style="background-image: url('/fileadmin/_processed_/1/5/csm_forschen_Medienzentrum_a63bcda262.jpg');"></div>
+									
+								</div>
+							</div>
+						</div>
+
+					
+
+			</li>
+		
+	
+		
+			<li class="">
+				
+						<a href="/lehren/" class="more " data-title="Lehren an der Universität Konstanz">Lehren</a>
+
+						<div class="dropdown">
+							<div>
+								<div class="flex-container">
+									<ul>
+										<li class="primary">
+											<a href="/lehren/">
+												Lehren
+												<span class="icon-arrow-right"></span>
+											</a>
+										</li>
+										
+											<li id="">
+												<a href="/lehren/kodex-fuer-gute-lehre/" class="">Lehrprofil - Kodex für gute Lehre</a>
+											</li>
+										
+											<li id="">
+												<a href="/lehren/weiterentwicklung-der-lehre/" class="">Weiterentwicklung der Lehre</a>
+											</li>
+										
+											<li id="">
+												<a href="/lehren/hochschulweite-lehrprojekte/" class="">Hochschulweite Lehrprojekte</a>
+											</li>
+										
+											<li id="">
+												<a href="/lehren/lehrendenportal/" class="">Lehrendenportal</a>
+											</li>
+										
+											<li id="">
+												<a href="/lehren/lehrendenportal/foerderprogramme-und-preise/" class="">Förderprogramme und Preise</a>
+											</li>
+										
+											<li id="">
+												<a href="https://www.uni-konstanz.de/lehren/lehrendenportal/#c855363" class="">Ansprechpersonen</a>
+											</li>
+										
+											<li id="">
+												<a href="/forschen/international/" class="">International</a>
+											</li>
+										
+									</ul>
+									
+										<div class="image-container grayscale" style="background-image: url('/fileadmin/_processed_/3/2/csm_lehren_landingpage_79364329e2.png');"></div>
+									
+								</div>
+							</div>
+						</div>
+
+					
+
+			</li>
+		
+	
+		
+			<li class=" highlight">
+				
+						<a href="https://uni.kn/campus">campus.kn</a>
+					
+
+			</li>
+		
+	
+</ul>
+
+
+			
+
+			<ul id="nav-meta" class="nav-meta">
+				
+					<li class="accessibility">
+						<a href="/universitaet/ueber-die-universitaet-konstanz/informationen-in-deutscher-gebaerdensprache-und-in-leichter-sprache/informationen-in-leichter-sprache/" class="header-meta-nav-button">
+							
+							
+							<span class=""><img title="Leichte Sprache" alt="Leichte Sprache" src="/_assets/a92153751098915699a1afa17e77f864/Images/leichte_sprache100.jpeg" width="20" height="20" /></span>
+						</a>
+					</li>
+					<li class="accessibility">
+						<a href="/universitaet/ueber-die-universitaet-konstanz/informationen-in-deutscher-gebaerdensprache-und-in-leichter-sprache/informationen-in-deutscher-gebaerdensprache/" class="header-meta-nav-button">
+							
+							
+							<span class=""><img title="Gebärdensprache" alt="Gebärdensprache" src="/_assets/a92153751098915699a1afa17e77f864/Images/gehoerlos100.jpeg" width="20" height="20" /></span>
+						</a>
+					</li>
+				
+
+				
+
+				
+
+<li class="sub language list">
+	<button class="toggle" title="Sprache wechseln" data-open="Weitere Sprachen anzeigen"
+					data-close="Weitere Sprachen ausblenden" aria-expanded="false">
+		<i class="icon-globe"></i>
+		
+			
+				<abbr title="Deutsch" lang="de">de</abbr>
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+	</button>
+	<ul class="dropdown-meta">
+		
+			
+		
+			
+				<li>
+					<a title="English" href="/en/it-security-measures-over-the-festive-period/">
+						<span lang="en">English</span>
+					</a>
+				</li>
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+	</ul>
+</li>
+
+
+
+
+				
+					
+
+<li class="sub myukn-menu">
+	<button class="toggle" title="Login">
+		
+				<span class="icon-user"></span>
+			
+
+		<span class="hidden">
+			Meine Universität
+		</span>
+	</button>
+	<div class="dropdown-meta">
+
+		
+				
+
+
+
+<span data-url-loginform="/?return_url=https%3A%2F%2Fwww.uni-konstanz.de%2Fit-schutzmassnahmen-ueber-die-feiertage%2F&type=1681">Loading...</span>
+
+
+
+
+
+
+			
+	</div>
+</li>
+
+
+				
+
+				<li class="search" data-layer="search">
+					<button type="button" class="toggle" title="Suchoverlay Öffnen/Schließen">
+						<span class="icon-search"></span>
+						<span class="hidden">
+							Suchoverlay Öffnen/Schließen
+						</span>
+					</button>
+				</li>
+			</ul>
+
+		</div>
+	</nav>
+
+	
+		<div class="masthead" role="banner">
+			<div class="flex-container">
+				
+
+<div class="left">
+	
+			
+<div class="logo-large">
+	<a href="/">
+		<img alt="Universität Konstanz" src="/_assets/a92153751098915699a1afa17e77f864/Images/logo.svg" width="737" height="283" />
+	</a>
+</div>
+
+
+		
+
+	
+
+
+	
+			<div>
+				
+						<span>
+							
+								
+							
+						</span>
+					
+				<h1>IT-Schutzmaßnahmen über die Feiertage</h1>
+			</div>
+		
+
+
+
+</div>
+
+<div class="right">
+	
+</div>
+
+
+			</div>
+
+			
+
+			
+
+
+	<nav class="breadcrumb" aria-label="Sie befinden sich hier">
+		
+			
+					<span>IT-Schutzmaßnahmen über die Feiertage</span>
+				
+
+			
+		
+	</nav>
+
+
+
+		</div>
+	
+</header>
+
+
+
+
+
+	<div class="main" id="main">
+		<div class="flex-container">
+			
+
+<nav class="sidebar" id="sidebar-menu" role="navigation" aria-label="Unternavigation">
+	<button class="toggle">
+		Menü
+	</button>
+	<ul>
+		
+	</ul>
+</nav>
+
+
+
+
+			<section class="container columns" id="content" role="main">
+				<!--TYPO3SEARCH_begin-->
+				
+    
+
+            <div id="c1052703" class="frame frame-default frame-type-page-header frame-layout-0">
+                
+                
+                    
+
+
+
+                
+                
+	
+			
+	<header class="">
+		
+	
+			
+
+
+
+<figure class="image single ">
+	
+			
+					
+
+
+
+    
+            
+        
+
+    <img
+        class="image-embed-item colored"
+        src="/fileadmin/_processed_/3/0/csm_Luftaufnahme_Juni_2026_Copyright_Frank_Nachtwey_070d434331.jpg"
+        loading="eager"
+        title="Luftaufnahme Uni Konstanz, Foto: Frank Nachtwey"
+        alt="Luftaufnahme Uni Konstanz, Foto: Frank Nachtwey" />
+
+
+
+				
+		
+	
+		<figcaption class="image-caption">
+			<button>
+				<span class="icon-info"></span>
+				<span class="hidden">Bildbeschreibung anzeigen</span>
+			</button>
+			<span>Luftaufnahme Uni Konstanz, Foto: Frank Nachtwey</span>
+		</figcaption>
+	
+</figure>
+
+
+			<div>
+				<h2><span>ZEuS und Mobility-Online über die Feiertage nicht erreichbar</span></h2>
+				
+			</div>
+		
+
+	</header>
+
+		
+
+                
+                    
+
+
+
+                
+            </div>
+
+        
+
+
+				<div class="content detail">
+					
+    
+
+            <div id="c1052708" class="frame frame-default frame-type-textmedia frame-layout-0">
+                
+                
+                    
+
+
+
+                
+                
+	<div class="ce-textpic">
+		
+			
+
+
+
+
+		
+
+		
+			<div class="ce-bodytext">
+				<p>Von Dienstag, 22. Dezember 2026, 12 Uhr, bis Montag, 4. Januar 2027, voraussichtlich 12 Uhr, sind ZEuS, ZEuS-Alumni und Mobility-Online abgeschaltet. In dieser Zeit können Sie diese Portale nicht nutzen. Die Universität schaltet die Systeme wegen der aktuellen Sicherheitslage ab, um Ihre Daten zu schützen.</p>
+			</div>
+		
+
+		
+	</div>
+
+	
+
+
+                
+                    
+
+
+
+                
+            </div>
+
+        
+
+
+    
+
+            <div id="c1052709" class="frame frame-default frame-type-textmedia frame-layout-0">
+                
+                
+                    
+
+
+
+                
+                
+	<div class="ce-textpic">
+		
+			
+
+
+
+
+		
+
+		
+			<div class="ce-bodytext">
+				<h3>Für Studieninteressierte: Bewerbung um einen Studienplatz</h3>
+<p>Während der Abschaltung können Sie keine Bewerbung über ZEuS einreichen. Ab dem 4. Januar 2027, voraussichtlich 12 Uhr, ist das wieder möglich. Wir freuen uns auf Ihre Bewerbung!</p>
+<p>Unser Tipp: Nutzen Sie die Zeit, um Ihre Bewerbung vorzubereiten. Dann geht es im Januar schneller:</p><ul class="list"><li data-list-item-id="eefd98d83d04bf44aa446e0289bd078b2">Zeugnis einscannen: Ihr Abiturzeugnis oder Ihre andere Hochschulzugangsberechtigung</li><li data-list-item-id="e210b250425897d3348518b8fe1333ecd">Ggf. Orientierungstest abschließen: <a href="/studieren/vor-dem-studium/bewerbung-und-immatrikulation/orientierungsverfahren/" target="_blank">Informationen zum Orientierungsverfahren</a></li><li data-list-item-id="effae89eb768c38bf4c53d6b4b06c739f">Sprachnachweise organisieren, falls Ihr Wunschstudiengang (Master) welche verlangt: <a href="/studieren/vor-dem-studium/studienangebot/studiengaenge-a-z/" target="_blank">Studiengänge A-Z</a></li></ul>
+			</div>
+		
+
+		
+	</div>
+
+	
+
+
+                
+                    
+
+
+
+                
+            </div>
+
+        
+
+
+    
+
+            <div id="c1052711" class="frame frame-default frame-type-textmedia frame-layout-0">
+                
+                
+                    
+
+
+
+                
+                
+	<div class="ce-textpic">
+		
+			
+
+
+
+
+		
+
+		
+			<div class="ce-bodytext">
+				<h3>Für Auslandsaufenthalte: Mobility-Online</h3>
+<p>Bewerbungen für Auslandsaufenthalte und Austauschprogramme (Incoming und Outgoing) sind im selben Zeitraum nicht möglich.</p>
+			</div>
+		
+
+		
+	</div>
+
+	
+
+
+                
+                    
+
+
+
+                
+            </div>
+
+        
+
+
+    
+
+            <div id="c1052712" class="frame frame-default frame-type-textmedia frame-layout-0">
+                
+                
+                    
+
+
+
+                
+                
+	<div class="ce-textpic">
+		
+			
+
+
+
+
+		
+
+		
+			<div class="ce-bodytext">
+				<h3>Für Alumni</h3>
+<p>Während der Abschaltung können Sie sich weder bei ZEuS-Alumni anmelden noch neu registrieren. Wenn Sie ein E-Mail-Konto der Universität nutzen, gilt außerdem: Vom 16. Dezember 2026 bis 4. Januar 2027 erreichen Sie Ihre E-Mails in SOGo (Webmail) nur über eduVPN. Bitte richten Sie eduVPN ein, falls Sie das noch nicht getan haben.</p>
+<p><a href="https://www.uni-konstanz.de/alumni/aktuelles/detailseite-news-alumni/it-schutzmassnahmen-ueber-die-feiertage/" target="_blank">Weitere Informationen</a></p>
+			</div>
+		
+
+		
+	</div>
+
+	
+
+
+                
+                    
+
+
+
+                
+            </div>
+
+        
+
+
+    
+
+            <div id="c1052713" class="frame frame-default frame-type-quote frame-layout-0">
+                
+                
+                    
+
+
+
+                
+                
+	
+			
+	<figure class="quote ">
+		<blockquote><span>Vielen Dank für Ihr Verständnis und schöne Feiertage!</span></blockquote>
+		<figcaption><span><cite>Ihre Universität Konstanz</cite></span></figcaption>
+	</figure>
+
+		
+
+
+                
+                    
+
+
+
+                
+            </div>
+
+        
+
+
+				</div>
+				<aside class="content-right">
+					
+    
+
+            <div id="c1052704" class="frame frame-default frame-type-linklist frame-layout-0">
+                
+                
+                    
+
+
+
+                
+                
+	
+			
+
+<section class="box download">
+	
+		<h2>Weitere Informationen</h2>
+	
+	<ul>
+		
+
+	
+		<li>
+			<a href="https://www.kim.uni-konstanz.de/campusmanagement/zeus-news-detailansicht/abschaltung-von-zeus-ueber-die-weihnachtsferien-und-jahreswechsel/">
+				
+					
+				
+				<i class="icon-arrow-external"></i>Abschaltung von ZEuS über die Weihnachtsferien und Jahreswechsel
+				
+			</a>
+		</li>
+	
+		<li>
+			<a href="https://www.kim.uni-konstanz.de/kim-news/news-detailseite/it-schutzmassnahmen-sogo-ilias-und-weitere-dienste-von-ausserhalb-nur-ueber-eduvpn-nutzbar/">
+				
+					
+				
+				<i class="icon-arrow-external"></i>IT-Schutzmaßnahmen: SOGo, ILIAS und weitere Dienste von außerhalb nur über eduVPN nutzbar + Einschränkungen bei ZEuS
+				
+			</a>
+		</li>
+	
+
+
+
+
+
+
+
+	</ul>
+</section>
+
+
+
+		
+
+                
+                    
+
+
+
+                
+            </div>
+
+        
+
+
+				</aside>
+				<!--TYPO3SEARCH_end-->
+			</section>
+		</div>
+		<div class="content-related">
+			
+		</div>
+	</div>
+
+
+
+
+<footer role="contentinfo" class="">
+	<div>
+		<a class="jump-top" href="#"
+			 title="Zum Inhaltsanfang">
+			<strong>
+				Zum Inhaltsanfang
+			</strong>
+			<i class="icon-arrow-up"></i>
+		</a>
+		
+
+		
+
+		<nav id="footer-menu" aria-label="Hilfe und Kontakt">
+			<ul>
+				
+						
+						<li>
+							<a href="/universitaet/allginfo-footer/impressum-kontakt-und-haftungsausschluss/">
+								Impressum, Kontakt und Haftungsausschluss
+							</a>
+						</li>
+						<li>
+							<a href="/universitaet/allginfo-footer/datenschutzinformation/">
+								Datenschutzinformation
+							</a>
+						</li>
+						<li>
+							<a href="/universitaet/allginfo-footer/erklaerung-zur-barrierefreiheit/">
+								Erklärung zur Barrierefreiheit
+							</a>
+						</li>
+						<li>
+							<a href="/personalabteilung/stellenangebote-1/stellenangebote-der-universitaet-konstanz/">
+								Stellenangebote
+							</a>
+						</li>
+						
+							<li>
+								<a href="mailto:onlineredaktion@uni-konstanz.de">
+									Kontakt zur Redaktion dieser Webseite
+								</a>
+							</li>
+						
+						<li>
+							<a href="/kanzlerbuero-ppo/ideen-und-feedback/">
+								Ideen- und Feedbackportal
+							</a>
+						</li>
+						<li>
+							<a href="/interne-revision/hinweisgeberstelle/">
+								Hinweisgeberstelle
+							</a>
+						</li>
+						<li>
+							<a href="/universitaet/leitung-organisation-und-verwaltung/struktur-prozesse-und-rechtliches/beratung-und-hilfe-bei-konflikten-und-diskriminierungen/">
+								Beratung bei Konflikten/Diskriminierungen
+							</a>
+						</li>
+						<li>
+							&nbsp;<b>
+								Notrufnummer der Universität: 2222
+							</b>
+						</li>
+						<li>
+							<a href="/agu/arbeitssicherheit/notfall-und-unfallabwicklung/">
+								Notfall- und Unfallabwicklung
+							</a>
+						</li>
+<!--
+						<li>
+								<button onClick="window.print()">
+									Seite drucken
+								</button>
+							</li>
+//-->
+					
+			</ul>
+
+			<div class="box">
+				<ul>
+					
+							
+							
+								<li>
+									<a href="https://bsky.app/profile/uni-konstanz.de">
+										Bluesky
+									</a>
+								</li>
+							
+								<li>
+									<a href="https://www.instagram.com/unikonstanz/">
+										Instagram
+									</a>
+								</li>
+							
+								<li>
+									<a href="https://de.linkedin.com/school/university-of-konstanz/">
+										LinkedIn
+									</a>
+								</li>
+							
+								<li>
+									<a href="https://bawü.social/@unikonstanz">
+										Mastodon
+									</a>
+								</li>
+							
+								<li>
+									<a href="https://www.youtube.com/user/UniversitaetKonstanz">
+										YouTube
+									</a>
+								</li>
+							
+						
+				</ul>
+			</div>
+
+		</nav>
+
+		<p>
+			
+				<em>
+					&copy;
+					Universität Konstanz
+					2026
+				</em>
+			
+
+			
+			<span style="margin-left: 20px;">
+				Page Identifier: 172172
+			</span>
+		</p>
+	</div>
+</footer>
+
+<!-- popup area -->
+<div class="layer search">
+	<div class="content-container">
+		<button class="close">
+			<i class="icon-close"></i>
+			<span class="hidden">
+				Suche ausblenden
+			</span>
+		</button>
+
+		<h2>
+			
+					Universität Konstanz Suche
+				
+
+		</h2>
+		<nav class="tab-menu tab-toggle">
+			<ul>
+				<li class="on">
+					<a href="#" class="">
+						<span>Seitensuche</span>
+					</a>
+				</li>
+				
+					<li>
+						<form class="form-external" method="get" target="_blank"
+									action="https://konstanz.summon.serialssolutions.com/de-DE/search">
+							<input type="text" class="search-external hidden" id="summon-search-field" name="s.q">
+							<button type="submit">KonSearch <span class="icon-arrow-external"></span></button>
+						</form>
+					</li>
+					<li>
+						<form class="form-external" name="display" target="_blank" method="get"
+									action="https://libero.ub.uni-konstanz.de/libero/WebopacOpenURL.cls">
+							<input type="text" class="search-external hidden" name="TERM_1" id="TERM_1">
+							<input type="hidden" name="sid" value="Libero:Kon">
+							<input type="hidden" name="sortby" value="5">
+							<input type="hidden" name="searchby1" value="ANYW">
+							<button type="submit" value="SEARCH" name="ACTION">
+								Lokaler Bibliothekskatalog
+								<span class="icon-arrow-external"></span>
+							</button>
+						</form>
+					</li>
+				
+			</ul>
+		</nav>
+		<div>
+			<section class="container">
+				<div class="content detail">
+					<form
+						accept-charset="utf-8"
+						method="get"
+						action="/suche/"
+						id="tx-solr-search-form-pi-results">
+						<div class="flex-container">
+							<label for="sitesearch" class="hidden">
+								Suchbegriffe
+							</label>
+							<input type="hidden" value="0" name="L">
+							<input type="search" id="sitesearch"
+										 placeholder="Suchen"
+										 value="" name="q" class="tx-solr-q ui-autocomplete-input" autocomplete="off"
+										 aria-autocomplete="list" aria-haspopup="true">
+							<button type="submit" title="Suche">
+								Suchen
+								<span class="icon-search"></span>
+							</button>
+						</div>
+					</form>
+					<section class="result" style="display:none;">
+						<h2 class="hidden">
+							Suchergebnisse
+						</h2>
+						<h3>
+							Vorschläge
+						</h3>
+						<ul>
+						</ul>
+					</section>
+				</div>
+			</section>
+		</div>
+	</div>
+</div>
+
+
+
+
+<script id="powermail_conditions_container" data-condition-uri="https://www.uni-konstanz.de/it-schutzmassnahmen-ueber-die-feiertage/condition.json"></script>
+<script src="/_assets/4494abc9f78ce463c181602903984673/JavaScript/main.js?1784724585"></script>
+<script src="/_assets/6b4f2a2766cf7ae23f682cf290eb0950/JavaScript/PowermailCondition.min.js?1773495046" defer="defer"></script>
+<script src="/_assets/948410ace0dfa9ad00627133d9ca8a23/JavaScript/Powermail/Form.min.js?1787641085" defer="defer"></script>
+<script src="/_assets/a92153751098915699a1afa17e77f864/JavaScripts/Static/Extensions/Powermail/prevent-double-submit.js?1797582804"></script>
+<script src="/_assets/a92153751098915699a1afa17e77f864/JavaScripts/Static/magnific.popup.js?1797582804"></script>
+<script src="/_assets/a92153751098915699a1afa17e77f864/JavaScripts/Static/owl.carousel.min.js?1797582804"></script>
+<script src="/_assets/a92153751098915699a1afa17e77f864/JavaScripts/Static/masonry.pkgd.min.js?1797582804"></script>
+<script src="/_assets/a92153751098915699a1afa17e77f864/JavaScripts/Static/mediaelement-and-player.min.js?1797582804"></script>
+<script src="/_assets/a92153751098915699a1afa17e77f864/JavaScripts/Static/picturefill.min.js?1797582804"></script>
+<script src="/_assets/a92153751098915699a1afa17e77f864/JavaScripts/Static/fancybox.min.js?1797582804"></script>
+<script src="/_assets/a92153751098915699a1afa17e77f864/JavaScripts/Dynamic/main.js?1797582834"></script>
+<script>
+    let containers = document.querySelectorAll('[data-url-loginform]');
+    containers.forEach(function(container) {
+        let url = container.getAttribute('data-url-loginform');
+        fetch(url)
+            .then((response) => response.text())
+            .then((data) => write(data, container));
+    });
+
+    function write(data, container) {
+        container.innerHTML = data;
+    }
+</script>
+<!-- Piwik -->
+<script type="text/javascript">
+  var _paq = _paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(["setDocumentTitle", document.domain + "/" + document.title]);
+  _paq.push(["setCookieDomain", "*.uni-konstanz.de"]);
+  _paq.push(['setDomains', '*.uni-konstanz.de']);
+  _paq.push(["disableCookies"]);
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//piwik.uni-konstanz.de/";
+    _paq.push(['setTrackerUrl', u+'piwik.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'piwik.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Piwik Code -->
+</body>
+</html>
