@@ -812202,6 +812202,26 @@
         </server-credentials-in-use>
     </host>
     <host>
+        <ewp:admin-email>ewp-plus@it.auth.gr</ewp:admin-email>
+        <ewp:admin-email>ewp-monitor@it.auth.gr</ewp:admin-email>
+        <ewp:admin-provider>EWP Dashboard</ewp:admin-provider>
+        <ewp:admin-notes>Manifest File for general endpoints Erasmus Dashboard.</ewp:admin-notes>
+        <apis-implemented>
+            <d6:discovery version="6.0.0">
+                <d6:url>https://unizoneewp.it.auth.gr/rest/manifest/ife-montpellier.fr</d6:url>
+            </d6:discovery>
+        </apis-implemented>
+        <institutions-covered>
+            <hei-id>ife-montpellier.fr</hei-id>
+        </institutions-covered>
+        <client-credentials-in-use>
+            <rsa-public-key sha-256="d4f9ca8184785efaa803a324e97793737e3edf4c8ff766f949f0efb996b51135"/>
+        </client-credentials-in-use>
+        <server-credentials-in-use>
+            <rsa-public-key sha-256="d4f9ca8184785efaa803a324e97793737e3edf4c8ff766f949f0efb996b51135"/>
+        </server-credentials-in-use>
+    </host>
+    <host>
         <ewp:admin-email>emrex-admin@postit.csc.fi</ewp:admin-email>
         <ewp:admin-provider>CSC</ewp:admin-provider>
         <apis-implemented>
@@ -821235,6 +821255,11 @@ Standort Lörrach</name>
             <other-id type="erasmus">F  SAUMUR05</other-id>
             <other-id type="pic">951975849</other-id>
             <name>INSTITUT FRANCAIS DU CHEVAL ET DE L EQUITATION</name>
+        </hei>
+        <hei id="ife-montpellier.fr">
+            <other-id type="erasmus">F  MONTPEL55</other-id>
+            <other-id type="pic">912633425</other-id>
+            <name>INSTITUTS DE FORMATION EN ERGOTHERAPIE ET KINESITHERAPIE</name>
         </hei>
         <hei id="ifj.edu.pl">
             <other-id type="erasmus">PL KRAKOW27</other-id>
@@ -868493,6 +868518,18 @@ International Cooperation Office</name>
             xFWb87U0vbIqI21SLgWBYrTXNnUzRXj58FSRUwPq9sup8QegtlHakW9rz1xxgcXZf9RLZ7CLyVI5
             eZyYY81dgAyyAIaY5PnW7Yah8jzXlNDEOFYpS/rMNz9nUPo0OOvqTF2mS9tNWC9+AUc9pSNzK4z+
             nYZNUTphpw5v4EipKMuBVBEjFaLzZMXhb9rxJkEf6gkCAwEAAQ==
+        </rsa-public-key>
+        <rsa-public-key sha-256="d4f9ca8184785efaa803a324e97793737e3edf4c8ff766f949f0efb996b51135">
+            MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAqMkE8qx8vRDowQGVy0VP68RvYqQEoxba
+            IS1zXbr3OPPpk6ERseQB5HCv0NEBUAtR8//MC/iv1Vbgh8EhFxIPQSPFfgc8LDAmiiIbfABSw44K
+            d3xC9EZHKh3DlZwIwM/1s8H5A1Xs97IMNi3tTeVbe9lXyXBUUF1RGdLyidpRUE7UsOvufkIsKqVA
+            Pv85zsILg1bzxPnDYZ0O3TW30MHYmvzljipURv5SPfH3hNhYWj5D0GGB94KJiIQSs5LnLitKmGAo
+            r0JrDA1yQATefKMGufqLXBonz7M1p8wEeIC0UHdIU3Ptp6rmIi9iv6qWvyLtc04wJMshGzls9Kth
+            W7TDuIHM0EBd80PVsTUwrDFsxHr5cMKbiek40lWcVpLG/x9JXnLPJj3GraExsIQ4Yy1scAXpCftp
+            VCWavkP4tgiHoTsCQxSBdtV9+neZvyVwA7GvyfCep+r5go1e3XnE6aR5vw+ShOXbYjId+SDnbUJ+
+            hHc1bgznPdjzyTJCBpkRyJlPkpCbbg5+JGaEBd/k1pY/ZLdbsyhH4j6Mk6xNZlnNBPJ00jMbkdlh
+            08X7BiPna2btBVFe+/xFD8S2sElDomn+prpl6Jf/tGV32PM5RC/1hlOCila9cnI7O0o5b2hmPBIV
+            PWwaQLLTTHwFgm6oJm0v3Hc+plnEaB2MgUK7vyYjoksCAwEAAQ==
         </rsa-public-key>
         <rsa-public-key sha-256="d4fcf8781a1ed0e72f46fbbb2e230bcb3b2b8258ec1bb49869c67d62c85cd4d2">
             MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAz/CcY7UP/0jn/oJzFpDyDl7bN+OS1flb
