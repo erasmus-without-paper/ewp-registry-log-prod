@@ -632956,7 +632956,6 @@
                 <ia7:get-url>https://ewp.erasmusport.com/aybu.edu.tr/iias/get</ia7:get-url>
                 <ia7:max-iia-ids>1</ia7:max-iia-ids>
                 <ia7:index-url>https://ewp.erasmusport.com/aybu.edu.tr/iias/index</ia7:index-url>
-                <ia7:stats-url>https://ewp.erasmusport.com/aybu.edu.tr/iia/stats</ia7:stats-url>
             </ia7:iias>
             <iaa2:iias-approval
                 xmlns:iaa2="https://github.com/erasmus-without-paper/ewp-specs-api-iias-approval/blob/stable-v2/manifest-entry.xsd"
@@ -633086,7 +633085,6 @@
                 <oml1:get-url>https://ewp.erasmusport.com/aybu.edu.tr/omobility-las/get</oml1:get-url>
                 <oml1:index-url>https://ewp.erasmusport.com/aybu.edu.tr/omobility-las/index</oml1:index-url>
                 <oml1:update-url>https://ewp.erasmusport.com/aybu.edu.tr/omobility-las/update</oml1:update-url>
-                <oml1:stats-url>https://ewp.erasmusport.com/aybu.edu.tr/omobility-las/stats</oml1:stats-url>
                 <oml1:max-omobility-ids>1</oml1:max-omobility-ids>
             </oml1:omobility-las>
             <omlc1:omobility-la-cnr
@@ -633111,6 +633109,51 @@
                 <omlc1:url>https://ewp.erasmusport.com/aybu.edu.tr/omobility-la/cnr</omlc1:url>
                 <omlc1:max-omobility-ids>1</omlc1:max-omobility-ids>
             </omlc1:omobility-la-cnr>
+            <im1:imobilities
+                xmlns:im1="https://github.com/erasmus-without-paper/ewp-specs-api-imobilities/blob/stable-v1/manifest-entry.xsd"
+                version="1.0.0"
+            >
+                <im1:http-security>
+                    <sec:client-auth-methods>
+                        <sec-A2:httpsig/>
+                    </sec:client-auth-methods>
+                    <sec:server-auth-methods>
+                        <sec-B1:tlscert/>
+                        <sec-B2:httpsig/>
+                    </sec:server-auth-methods>
+                    <sec:request-encryption-methods>
+                        <sec-C1:tls/>
+                    </sec:request-encryption-methods>
+                    <sec:response-encryption-methods>
+                        <sec-D1:tls/>
+                    </sec:response-encryption-methods>
+                </im1:http-security>
+                <im1:get-url>https://ewp.erasmusport.com/aybu.edu.tr/imobilities</im1:get-url>
+                <im1:max-omobility-ids>1</im1:max-omobility-ids>
+                <im1:sends-notifications/>
+            </im1:imobilities>
+            <imc1:imobility-cnr
+                xmlns:imc1="https://github.com/erasmus-without-paper/ewp-specs-api-imobility-cnr/blob/stable-v1/manifest-entry.xsd"
+                version="1.0.0"
+            >
+                <imc1:http-security>
+                    <sec:client-auth-methods>
+                        <sec-A2:httpsig/>
+                    </sec:client-auth-methods>
+                    <sec:server-auth-methods>
+                        <sec-B1:tlscert/>
+                        <sec-B2:httpsig/>
+                    </sec:server-auth-methods>
+                    <sec:request-encryption-methods>
+                        <sec-C1:tls/>
+                    </sec:request-encryption-methods>
+                    <sec:response-encryption-methods>
+                        <sec-D1:tls/>
+                    </sec:response-encryption-methods>
+                </imc1:http-security>
+                <imc1:url>https://ewp.erasmusport.com/aybu.edu.tr/imobility/cnr</imc1:url>
+                <imc1:max-omobility-ids>1</imc1:max-omobility-ids>
+            </imc1:imobility-cnr>
         </apis-implemented>
         <institutions-covered>
             <hei-id>aybu.edu.tr</hei-id>
